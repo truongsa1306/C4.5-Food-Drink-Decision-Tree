@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local reports, presentation scripts, and review intermediates
+/report/
+/tmp/
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.zip
+~$*
+
+# Download the full source CSV separately; keep the small demo datasets.
+/data/raw/
+
+# Interactive sessions may contain user-entered data and machine paths.
+/outputs/demo/*
+!/outputs/demo/example_case_results.csv
+!/outputs/demo/form_placeholder_preview.png
+
+# Local configuration, credentials, and logs
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

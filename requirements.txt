@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.1
+jupyter>=1.0
+nbclient>=0.8
+ipykernel>=6
+ipywidgets>=8.1,<9
+jupyterlab>=4,<5

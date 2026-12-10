@@ -1,0 +1,25 @@
+partition,model,class,roc_auc_ovr,support
+final_test,Majority baseline,Beverage,0.5,100
+final_test,Majority baseline,Dessert,0.5,100
+final_test,Majority baseline,Lunch/Snacks,0.5,100
+final_test,Majority baseline,Main Dish,0.5,100
+final_test,ID3-like (information gain),Beverage,0.9298833333333332,100
+final_test,ID3-like (information gain),Dessert,0.9491,100
+final_test,ID3-like (information gain),Lunch/Snacks,0.8038666666666667,100
+final_test,ID3-like (information gain),Main Dish,0.8509333333333333,100
+final_test,CART-like (Gini),Beverage,0.9404333333333333,100
+final_test,CART-like (Gini),Dessert,0.9522666666666667,100
+final_test,CART-like (Gini),Lunch/Snacks,0.8084,100
+final_test,CART-like (Gini),Main Dish,0.84565,100
+final_test,C4.5-like (gain ratio),Beverage,0.9473999999999999,100
+final_test,C4.5-like (gain ratio),Dessert,0.9323999999999999,100
+final_test,C4.5-like (gain ratio),Lunch/Snacks,0.7918333333333334,100
+final_test,C4.5-like (gain ratio),Main Dish,0.8515,100
+final_test,C4.5-like + reduced-error pruning,Beverage,0.9372833333333334,100
+final_test,C4.5-like + reduced-error pruning,Dessert,0.9204833333333332,100
+final_test,C4.5-like + reduced-error pruning,Lunch/Snacks,0.8133833333333333,100
+final_test,C4.5-like + reduced-error pruning,Main Dish,0.8715666666666666,100
+final_test,Random forest (10 custom CART trees),Beverage,0.9762333333333334,100
+final_test,Random forest (10 custom CART trees),Dessert,0.9674666666666666,100
+final_test,Random forest (10 custom CART trees),Lunch/Snacks,0.8479166666666667,100
+final_test,Random forest (10 custom CART trees),Main Dish,0.8946166666666666,100

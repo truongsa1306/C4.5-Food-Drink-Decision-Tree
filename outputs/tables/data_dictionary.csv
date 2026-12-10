@@ -1,0 +1,17 @@
+column,meaning,unit_or_origin,model_role
+RecipeId,Food.com recipe identifier,source metadata,not used as a feature
+Name,Recipe name,source metadata,shown in examples only
+RecipeCategory,Original Food.com recipe category,source label,mapped to Class
+Calories,Recipe energy,kcal as supplied by source,model feature
+FatContent,Total fat,g as supplied by source,model feature
+SaturatedFatContent,Saturated fat,g as supplied by source,model feature
+CholesterolContent,Cholesterol,mg as supplied by source,model feature
+SodiumContent,Sodium,mg as supplied by source,model feature
+CarbohydrateContent,Carbohydrate,g as supplied by source,model feature
+FiberContent,Dietary fiber,g as supplied by source,model feature
+SugarContent,Sugar,g as supplied by source,model feature
+ProteinContent,Protein,g as supplied by source,model feature
+PrepMinutes,Preparation duration parsed from PrepTime,minutes,model feature
+CookMinutes,Cooking duration parsed from CookTime,minutes,model feature
+RecipeServings,Number of servings,servings as supplied by source,model feature
+Class,Four-class target derived from RecipeCategory,category label,target; excluded from X

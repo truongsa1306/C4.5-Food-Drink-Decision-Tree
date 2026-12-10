@@ -1,0 +1,3 @@
+partition,rows,fraction_of_sample
+development,1600,0.8
+final_test,400,0.2

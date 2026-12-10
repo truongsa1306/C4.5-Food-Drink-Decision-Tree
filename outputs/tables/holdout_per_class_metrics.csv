@@ -1,0 +1,25 @@
+model,Class,precision,recall,f1,support
+Majority baseline,Beverage,0.25,1.0,0.4,100
+Majority baseline,Dessert,0.0,0.0,0.0,100
+Majority baseline,Lunch/Snacks,0.0,0.0,0.0,100
+Majority baseline,Main Dish,0.0,0.0,0.0,100
+ID3-like (information gain),Beverage,0.7647058823529411,0.78,0.7722772277227723,100
+ID3-like (information gain),Dessert,0.797979797979798,0.79,0.7939698492462312,100
+ID3-like (information gain),Lunch/Snacks,0.5504587155963303,0.6,0.5741626794258374,100
+ID3-like (information gain),Main Dish,0.6666666666666666,0.6,0.631578947368421,100
+CART-like (Gini),Beverage,0.7610619469026548,0.86,0.8075117370892019,100
+CART-like (Gini),Dessert,0.8144329896907216,0.79,0.802030456852792,100
+CART-like (Gini),Lunch/Snacks,0.5876288659793815,0.57,0.5786802030456853,100
+CART-like (Gini),Main Dish,0.6666666666666666,0.62,0.6424870466321244,100
+C4.5-like (gain ratio),Beverage,0.81,0.81,0.81,100
+C4.5-like (gain ratio),Dessert,0.79,0.79,0.79,100
+C4.5-like (gain ratio),Lunch/Snacks,0.5853658536585366,0.48,0.5274725274725274,100
+C4.5-like (gain ratio),Main Dish,0.6440677966101694,0.76,0.6972477064220184,100
+C4.5-like + reduced-error pruning,Beverage,0.7522935779816514,0.82,0.784688995215311,100
+C4.5-like + reduced-error pruning,Dessert,0.7087378640776699,0.73,0.7192118226600985,100
+C4.5-like + reduced-error pruning,Lunch/Snacks,0.5824175824175825,0.53,0.5549738219895288,100
+C4.5-like + reduced-error pruning,Main Dish,0.6701030927835051,0.65,0.6598984771573604,100
+Random forest (10 custom CART trees),Beverage,0.8365384615384616,0.87,0.8529411764705882,100
+Random forest (10 custom CART trees),Dessert,0.8613861386138614,0.87,0.8656716417910448,100
+Random forest (10 custom CART trees),Lunch/Snacks,0.6024096385542169,0.5,0.546448087431694,100
+Random forest (10 custom CART trees),Main Dish,0.625,0.7,0.6603773584905661,100

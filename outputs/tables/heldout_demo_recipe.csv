@@ -1,0 +1,2 @@
+RecipeId,Name,RecipeCategory,Class,Calories,FatContent,SaturatedFatContent,CholesterolContent,SodiumContent,CarbohydrateContent,FiberContent,SugarContent,ProteinContent,PrepMinutes,CookMinutes,RecipeServings,Predicted_C45_like
+153963,Coffee Royal,Beverages,Beverage,99.9,0.0,0.0,0.0,0.3,4.2,0.0,4.2,0.0,5.0,5.0,1.0,Beverage

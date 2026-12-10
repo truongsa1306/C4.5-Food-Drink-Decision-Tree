@@ -1,0 +1,61 @@
+model,feature,importance
+ID3-like (information gain),Calories,0.01598668365632359
+ID3-like (information gain),FatContent,0.1231388040567256
+ID3-like (information gain),SaturatedFatContent,0.0
+ID3-like (information gain),CholesterolContent,0.02870885606665193
+ID3-like (information gain),SodiumContent,0.06884472839931521
+ID3-like (information gain),CarbohydrateContent,0.013481621960028502
+ID3-like (information gain),FiberContent,0.03046822567734705
+ID3-like (information gain),SugarContent,0.14943527965019313
+ID3-like (information gain),ProteinContent,0.3890233383420382
+ID3-like (information gain),PrepMinutes,0.01773868568317939
+ID3-like (information gain),CookMinutes,0.08225529665248117
+ID3-like (information gain),RecipeServings,0.08091847985571633
+CART-like (Gini),Calories,0.0006016579489856302
+CART-like (Gini),FatContent,0.13083079466757597
+CART-like (Gini),SaturatedFatContent,0.009129907664619635
+CART-like (Gini),CholesterolContent,0.014976342592977348
+CART-like (Gini),SodiumContent,0.07740004516293439
+CART-like (Gini),CarbohydrateContent,0.0
+CART-like (Gini),FiberContent,0.034522828782944374
+CART-like (Gini),SugarContent,0.13413209826655909
+CART-like (Gini),ProteinContent,0.38116402954624623
+CART-like (Gini),PrepMinutes,0.020577900128706236
+CART-like (Gini),CookMinutes,0.08880532173705445
+CART-like (Gini),RecipeServings,0.10785907350139674
+C4.5-like (gain ratio),Calories,0.02565259348762732
+C4.5-like (gain ratio),FatContent,0.016243837546368246
+C4.5-like (gain ratio),SaturatedFatContent,0.12323861484174531
+C4.5-like (gain ratio),CholesterolContent,0.003115686033219635
+C4.5-like (gain ratio),SodiumContent,0.07622303023299988
+C4.5-like (gain ratio),CarbohydrateContent,0.01532254499255746
+C4.5-like (gain ratio),FiberContent,0.03211530364519729
+C4.5-like (gain ratio),SugarContent,0.1411971793359717
+C4.5-like (gain ratio),ProteinContent,0.3924346369630281
+C4.5-like (gain ratio),PrepMinutes,0.01494432671539186
+C4.5-like (gain ratio),CookMinutes,0.05997146092445468
+C4.5-like (gain ratio),RecipeServings,0.0995407852814385
+C4.5-like + reduced-error pruning,Calories,0.027279787816323006
+C4.5-like + reduced-error pruning,FatContent,0.009686884167302266
+C4.5-like + reduced-error pruning,SaturatedFatContent,0.23071570530156169
+C4.5-like + reduced-error pruning,CholesterolContent,0.012724363889435224
+C4.5-like + reduced-error pruning,SodiumContent,0.02635548876595729
+C4.5-like + reduced-error pruning,CarbohydrateContent,0.012278817220051705
+C4.5-like + reduced-error pruning,FiberContent,0.04575009455515109
+C4.5-like + reduced-error pruning,SugarContent,0.12953137498117107
+C4.5-like + reduced-error pruning,ProteinContent,0.32916814579661646
+C4.5-like + reduced-error pruning,PrepMinutes,0.02754664245205352
+C4.5-like + reduced-error pruning,CookMinutes,0.022817744701397517
+C4.5-like + reduced-error pruning,RecipeServings,0.12614495035297918
+Random forest (10 custom CART trees),Calories,0.030339850985915157
+Random forest (10 custom CART trees),FatContent,0.08034214059536317
+Random forest (10 custom CART trees),SaturatedFatContent,0.04815249486372815
+Random forest (10 custom CART trees),CholesterolContent,0.04948968710660375
+Random forest (10 custom CART trees),SodiumContent,0.20848797922219756
+Random forest (10 custom CART trees),CarbohydrateContent,0.032525489861101146
+Random forest (10 custom CART trees),FiberContent,0.045000053830584585
+Random forest (10 custom CART trees),SugarContent,0.15644555503042087
+Random forest (10 custom CART trees),ProteinContent,0.16673493834134706
+Random forest (10 custom CART trees),PrepMinutes,0.05121971894542302
+Random forest (10 custom CART trees),CookMinutes,0.04707463443553143
+Random forest (10 custom CART trees),RecipeServings,0.08418745678178409

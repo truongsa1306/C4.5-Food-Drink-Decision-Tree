@@ -1,0 +1,7 @@
+step,name,rows_before,rows_after,rows_removed,detail
+1,Source audit,522517,522517,0,"Read 522,517 real rows and 28 source columns; source-level missingness exported."
+2,Target cohort,522517,142079,380438,"Kept exact RecipeCategory values: Beverages, Dessert, Lunch/Snacks, One Dish Meal; mapped to four Class labels."
+3,Recipe ID deduplication,142079,142079,0,Kept the first source row for each RecipeId before any train/test split.
+4,Type and duration conversion,142079,142079,0,Parsed PrepTime and CookTime into minutes; nutrient and serving columns converted to numeric.
+5,Required-field quality filter,142079,75403,66676,"Removed rows with any missing required feature (66,675 rows flagged), any negative numeric feature (2 flagged), or nonpositive servings (0 flagged); flags may overlap."
+6,Balanced modeling sample,75403,2000,73403,Random seed 42; selected up to 500 eligible recipes per class; full eligible cohort preserved in food_cleaned.csv.
