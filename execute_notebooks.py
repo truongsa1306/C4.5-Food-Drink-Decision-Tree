@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 from pathlib import Path
+import re
 import sys
 
 if sys.platform == "win32":
@@ -26,6 +27,14 @@ def execute_notebooks(paths: list[Path], project_root: str | Path) -> list[Path]
             kernel_name="python3",
             resources={"metadata": {"path": str(root)}},
         ).execute()
+        # The local demo link is valid only while the executing kernel is alive.
+        for cell in notebook.cells:
+            for output in cell.get("outputs", []):
+                data = output.get("data", {})
+                if "text/html" in data:
+                    data["text/html"] = re.sub(
+                        r'<a href="http://127\.0\.0\.1:\d+/\?token=[\w-]+" target="_blank">[^<]*</a>',
+                        "Chạy lại ô này để tạo liên kết demo trên máy của bạn.", data["text/html"])
         nbformat.write(notebook, path)
         executed_paths.append(path)
         code_cells = [cell for cell in notebook.cells if cell.cell_type == "code"]

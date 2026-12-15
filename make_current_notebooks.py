@@ -59,7 +59,7 @@ def build_current_notebooks(root):
     setup=pre_template[1].source.replace('from src.data import prepare_food_data, FEATURES, SOURCE_COLUMNS','import numpy as np\nimport os\nraw_csv=Path(os.environ.get("C45_RAW_CSV",str(ROOT/"data/raw/recipes.csv")))\nproject_root=ROOT\nmax_per_class=int(os.environ.get("C45_PER_CLASS","500"))\nrandom_state=int(os.environ.get("C45_SEED","42"))')
     preprocessing=[pre_template[0],nbformat.v4.new_code_cell(setup)]
     preprocessing += implementation_cells(root/'src/data.py',constants_only=True)
-    preprocessing += implementation_cells(root/'src/experiment.py',names={'stratified_split_indices'})
+    preprocessing += implementation_cells(root/'src/experiment.py',names={'stratified_split_indices','stratified_kfold_indices'})
     preprocessing += implementation_cells(root/'src/validation_selection.py',names={'make_partitions'})
     preprocessing.append(nbformat.v4.new_code_cell("STAGE_NAMES=['Cleaning','Integration','Transformation','Feature engineering & selection','Reduction','Splitting']"))
     source=(root/'src/preprocessing_slides.py').read_text(encoding='utf-8')
@@ -77,6 +77,10 @@ def build_current_notebooks(root):
         print('TRƯỚC' if phase=='before' else 'SAU')
         shown=frames.loc[frames.step.eq(step)&frames.phase.eq(phase)].dropna(axis=1,how='all')
         display(shown.drop(columns=['step','stage_name','phase']))'''))
+    checks=template_cells(root/'notebook_templates/duplicate_demo.py')
+    split_at=next(i for i,c in enumerate(checks) if c.source.startswith('### 6.1'))
+    audit_functions=implementation_cells(root/'src/duplicate_audit.py')
+    roles_at=next(i for i,c in enumerate(audit_functions) if c.source.startswith('def audit_partitions'))
     for i,start in enumerate(starts,1):
         end=starts[i] if i<6 else len(body)
         heading=next(c for c in pre_template if c.cell_type=='markdown' and c.source.startswith(f'## Bước {i}'))
@@ -86,6 +90,10 @@ def build_current_notebooks(root):
                4:"display(pd.DataFrame(decisions))",5:"display(sample.Class.value_counts())",
                6:"display(pd.crosstab(split.Partition,split.Class))\nassert split.RecipeId.nunique()==len(split)"}.get(i,'')
         preprocessing.append(nbformat.v4.new_code_cell(f'show_stage_results({i})\n'+extra))
+        if i==1:
+            preprocessing.extend([checks[0], *audit_functions[:roles_at], *checks[1:split_at]])
+        if i==6:
+            preprocessing.extend([checks[split_at], *audit_functions[roles_at:], *checks[split_at+1:]])
     preprocessing.extend(pre_template[-2:])
     pre_path=save(root,'01_Data_Preprocessing.ipynb',preprocessing)
 
@@ -113,7 +121,9 @@ print('Đã định nghĩa code trong notebook; model được lưu theo tên mo
     study_path=save(root,'06_Pruning_Methods_Study.ipynb',study)
     # One complete, runnable notebook for reviewing everything in sequence.
     intro=nbformat.v4.new_markdown_cell('# 00 — Toàn bộ đồ án bằng notebook Jupyter\nNhóm 1. Chạy lần lượt từng ô: sáu bước tiền xử lý có dữ liệu trước/sau, code xây cây, code cắt tỉa, thử cấu hình trên validation, confusion matrix, ROC-AUC và kết luận trên số liệu thật.')
-    full=[intro]+preprocessing+study
+    paired=template_cells(root/'notebook_templates/duplicate_sensitivity.py')
+    after_training=next(i+1 for i,c in enumerate(study) if c.source.startswith('decision=research(retrain=True)'))
+    full=[intro]+preprocessing+study[:after_training]+paired+study[after_training:]
     from make_notebooks import interactive_demo_cells
     full += [nbformat.v4.new_markdown_cell(s) if k=='markdown' else nbformat.v4.new_code_cell(s) for k,s in interactive_demo_cells()]
     full_path=save(root,'00_Full_Project_Demo.ipynb',full)
