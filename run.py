@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import pickle
 import platform
@@ -15,6 +16,9 @@ import pandas as pd
 
 from src.data import CLASS_ORDER, FEATURES, prepare_food_data
 from src.experiment import run_experiment
+from src.validation_selection import run_validation_selection
+from src.pruning_study import run_pruning_study
+from src.study_plots import build_study_plots
 from src.report import build_report
 from src.visualization import (
     class_distribution_svg, confusion_matrix_svg, cv_folds_svg,
@@ -49,6 +53,10 @@ def main(argv=None):
         parser.error(f"CSV not found at {raw_path}; see data/DATA_SOURCE.md")
     if args.folds < 2:
         parser.error("--folds must be at least 2")
+    if args.test_size != 0.2:
+        parser.error("The current paired pruning study fixes --test-size=0.2 for comparable partitions.")
+    os.environ.update(C45_RAW_CSV=str(raw_path), C45_PER_CLASS=str(args.per_class),
+                      C45_SEED=str(args.seed), C45_FOLDS=str(args.folds))
 
     started = time.perf_counter()
     header = pd.read_csv(raw_path, nrows=0).columns.tolist()
@@ -127,11 +135,17 @@ def main(argv=None):
     )
     report_path = build_report(project_root, audit, eligible_counts, sample, results,
                                source_rows=metadata["raw_rows"], source_columns=len(header))
+    selection = run_validation_selection(project_root, seed=args.seed)
+    print("Historical REP-only selection parameters:", selection["decision"]["parameters"])
+    study = run_pruning_study(project_root, repeats=(args.seed,args.seed+95),folds=args.folds,seed=args.seed)
+    build_study_plots(project_root)
+    print("Current pruning method selected by development CV:",study["decision"]["selected_method"])
+    print("Current complete study: notebooks 00 and 06. Report printed below is the historical C4.5-like report.")
     notebook_paths = build_notebooks(project_root)
     execute_notebooks(notebook_paths, project_root)
-    print("Holdout test summary:")
-    print(results["test_metrics"][["model", "accuracy", "macro_f1", "weighted_f1",
-                                   "macro_roc_auc_ovr", "weighted_roc_auc_ovr"]].to_string(index=False))
+    print("Current paired-pruning holdout summary:")
+    print(pd.read_csv(project_root/'outputs/pruning_study/test_metrics.csv')[[
+        'method','accuracy','macro_f1','macro_roc_auc_ovr','nodes','selected']].to_string(index=False))
     print(f"Report: {report_path}")
     print(f"Generated and executed {len(notebook_paths)} review/demo notebooks with saved outputs.")
     print(f"Runtime before final report/notebook write: {time.perf_counter() - started:.1f}s")

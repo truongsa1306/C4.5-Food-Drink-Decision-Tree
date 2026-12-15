@@ -13,7 +13,7 @@ def _pct(value) -> str:
 def build_report(project_root: str | Path, audit: pd.DataFrame, eligible_counts: pd.DataFrame,
                  sample: pd.DataFrame, results: dict, source_rows: int, source_columns: int) -> Path:
     project_root = Path(project_root)
-    report_path = project_root / "report" / "Final_Report.md"
+    report_path = project_root / "report" / "Final_Report_Legacy_C45Like.md"
     report_path.parent.mkdir(parents=True, exist_ok=True)
 
     cv = results["cv_summary"].sort_values("macro_f1_mean", ascending=False)

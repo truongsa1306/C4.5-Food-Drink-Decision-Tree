@@ -1,0 +1,2 @@
+source_rows,source_columns,scope_rows,out_of_scope_rows,reason
+522517,28,142079,380438,Bài toán chỉ nghiên cứu bốn category đã chọn; không coi category khác là dữ liệu bẩn.

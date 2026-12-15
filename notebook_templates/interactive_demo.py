@@ -46,21 +46,47 @@ DEMO_STATUS = {
 }
 
 def load_demo_context(root):
+    global DEMO_MODELS
+    current = root / "outputs/validation_selection"
+    study = root / "outputs/pruning_study"
+    study_meta = json.loads((study / "decision.json").read_text(encoding="utf-8")) if (study / "decision.json").is_file() else {}
+    if "completed_utc" in study_meta:
+        method = study_meta["selected_method"]
+        DEMO_MODELS = {"unpruned": ("C4.5 R8 — chưa hậu cắt tỉa", "unpruned.pkl"),
+                       "pruned": (f"C4.5 R8 + {method} — chọn bằng validation", method.lower().replace("-", "_")+".pkl")}
+        model_dir = study / "models"
+        prediction_file = study / "heldout_predictions.csv"
+        prediction_columns = {"unpruned": "Unpruned", "pruned": method}
+    elif (current / "selection.json").is_file() and "completed_utc" in json.loads((current / "selection.json").read_text(encoding="utf-8")):
+        DEMO_MODELS = {
+            "unpruned": ("C4.5 R8 — cấu hình đã chọn, chưa cắt", "selected_unpruned.pkl"),
+            "pruned": ("C4.5 R8 + REP — cấu hình đã chọn", "selected_pruned.pkl"),
+        }
+        model_dir = current / "models"
+        prediction_file = current / "heldout_predictions.csv"
+        prediction_columns = {"unpruned": "selected_unpruned", "pruned": "selected_pruned"}
+    else:
+        DEMO_MODELS = {"unpruned": ("C4.5-like chưa cắt (bản trước)", "c45_like_unpruned.pkl"),
+                       "pruned": ("C4.5-like sau cắt (bản trước)", "c45_like_pruned.pkl")}
+        model_dir = root / "outputs/models"
+        prediction_file = root / "outputs/tables/heldout_predictions.csv"
+        prediction_columns = {"unpruned": "C4.5-like (gain ratio)", "pruned": "C4.5-like + reduced-error pruning"}
     models = {}
     for key, (_, filename) in DEMO_MODELS.items():
-        path = root / "outputs/models" / filename
+        path = model_dir / filename
         if not path.is_file():
             raise FileNotFoundError(f"Thiếu mô hình {path}. Chạy pipeline của project trước.")
         with path.open("rb") as stream:
             models[key] = pickle.load(stream)  # artifact được tạo bởi project này
         if models[key].feature_names_ != FEATURES:
             raise ValueError("Mô hình và danh sách 12 đặc trưng không khớp. Hãy chạy lại pipeline.")
-    predictions = pd.read_csv(root / "outputs/tables/heldout_predictions.csv")
+    predictions = pd.read_csv(prediction_file)
     sample = pd.read_csv(root / "data/processed/food_model_sample.csv")
     holdout = predictions[["RecipeId"]].merge(sample, on="RecipeId", validate="one_to_one")
     if len(holdout) != len(predictions):
         raise ValueError("Không tìm đủ các RecipeId holdout trong mẫu đã lưu.")
-    return {"models": models, "holdout": holdout}
+    return {"models": models, "holdout": holdout, "prediction_file": prediction_file,
+            "prediction_columns": prediction_columns}
 
 # %% load-context
 demo_context = load_demo_context(ROOT)
@@ -342,8 +368,15 @@ def create_demo_interface(context, save_dir):
             "save_view": save_view, "submit": submit, "save": save}
 
 # %% launch-ui
-demo_ui = create_demo_interface(demo_context, ROOT / "outputs/demo")
-display(demo_ui["view"])
+from src.web_demo import start_demo_server
+demo_web = start_demo_server(ROOT)
+demo_ui = {"history": demo_web["history"]}
+display(HTML(f'''<div style="border:1px solid #888;padding:20px;border-radius:8px">
+<h3>Giao diện thử C4.5 trong trình duyệt</h3>
+<p><a href="{escape(demo_web['url'])}" target="_blank">Mở giao diện: nhập dữ liệu, thử ca đúng/sai, lưu kết quả</a></p>
+<p>Giao diện dùng HTML thông thường, không yêu cầu trình xem notebook hỗ trợ ipywidgets.</p>
+<p>Nếu đang xem output đã lưu và liên kết không mở được: chạy lại ô này với kernel đang hoạt động,
+hoặc mở <b>Mo_Giao_Dien_Demo.cmd</b> trong thư mục project.</p></div>'''))
 
 # %% [markdown]
 # ### Giữ kết quả thử ngay trong notebook

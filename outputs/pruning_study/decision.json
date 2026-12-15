@@ -1,0 +1,79 @@
+{
+  "selected_method": "MEP",
+  "selection_criterion": "highest mean outer-validation macro-F1; ties: fewer mean nodes, method name",
+  "method_scope": {
+    "Unpruned": "C4.5 R8 induction, no post-pruning (includes R8 build-time collapse)",
+    "Pre-pruning": "Depth and minimum-leaf-weight settings selected on inner validation",
+    "REP": "Bottom-up; non-increasing error count on inner pruning set",
+    "PEP": "Top-down; half-error correction per leaf and one standard error",
+    "EBP": "C4.5 R8 AddErrs; subtree replacement and raising; confidence factor tuned",
+    "CCP": "Weakest-link path with misclassification risk; subtree selected on inner validation",
+    "MEP": "Bottom-up m-estimate with uniform prior; m tuned on inner validation"
+  },
+  "outer_cv": {
+    "folds": 5,
+    "repeats": 2,
+    "seeds": [
+      42,
+      137
+    ]
+  },
+  "sample_sha256": "4ae15f4f94bebfe69e8582ccdd4069417137beed390975737a6b6c572e9a72f2",
+  "split_seed": 42,
+  "development_rows": 1600,
+  "test_rows": 400,
+  "selected_before_test": true,
+  "test_caveat": "Historical fixed holdout, used in earlier project reports; never used to choose methods/settings in this study.",
+  "locked_utc": "2026-12-15T06:10:00.252112+00:00",
+  "source_sha256": {
+    "c45_original.py": "15a4ae7ac3a0a20dc5d639798114a24c059c6efeec94128dd87665c0896d5fe8",
+    "pruning.py": "c7a033254e556f638dd224cf1e2872db23be4081f5d2e5a094ff84bb09e5c071",
+    "pruning_study.py": "b8598adc405cfce65feba249a11da13e8b4160e5e95aacd2d071d074dfb24ea0",
+    "preprocessing_slides.py": "6728d999aa75218c9980c59d8d1a2b9a9e46d0deead86dfc201907f5e733e761",
+    "experiment.py": "fff104fb0074b8d660051f21aa3a181e9449bac4bd1e3580f1d496a4b6ed1448"
+  },
+  "final_parameters": {
+    "Unpruned": {
+      "max_depth": null,
+      "min_samples_leaf": 2
+    },
+    "Pre-pruning": {
+      "max_depth": 6,
+      "min_samples_leaf": 2
+    },
+    "REP": {},
+    "PEP": {},
+    "EBP": {
+      "confidence_factor": 0.25,
+      "subtree_raising": true
+    },
+    "CCP": {
+      "alpha": 0.0,
+      "path_step": 0,
+      "risk": "misclassification"
+    },
+    "MEP": {
+      "m": 1.0
+    }
+  },
+  "paired_uncertainty": {
+    "n": 400,
+    "baseline_wrong_selected_correct": 1,
+    "baseline_correct_selected_wrong": 0,
+    "mcnemar_exact_two_sided_p": 1.0,
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 2026,
+    "delta_accuracy": 0.0024999999999999467,
+    "delta_accuracy_95ci": [
+      0.0,
+      0.007500000000000062
+    ],
+    "delta_macro_f1": 0.00199769665698335,
+    "delta_macro_f1_95ci": [
+      -0.0004133162089867276,
+      0.006693027110911103
+    ],
+    "scope": "Conditional on this previously used balanced holdout; not a population guarantee. Paired folds/repeats are not independent."
+  },
+  "completed_utc": "2026-12-15T06:10:03.201347+00:00"
+}

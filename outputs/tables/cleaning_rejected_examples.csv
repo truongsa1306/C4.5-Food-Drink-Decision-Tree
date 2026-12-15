@@ -1,0 +1,21 @@
+RecipeId,Name,CookTime,PrepTime,RecipeCategory,Calories,FatContent,SaturatedFatContent,CholesterolContent,SodiumContent,CarbohydrateContent,FiberContent,SugarContent,ProteinContent,RecipeServings,duplicate_id,missing_id,missing_or_unparseable,infinite,negative,invalid_servings
+47,Butter Pecan Cookies,PT9M,PT55M,Dessert,69.0,5.6,1.4,6.3,15.0,4.5,0.6,1.6,0.8,,False,False,True,False,False,False
+50,Biscotti Di Prato,PT50M,PT20M,Dessert,89.4,2.6,0.3,16.6,23.5,14.5,0.8,7.3,2.3,,False,False,True,False,False,False
+52,Cafe Cappuccino,,PT5M,Beverages,62.2,0.1,0.0,1.3,36.6,12.8,0.0,11.8,2.7,18.0,False,False,True,False,False,False
+53,Jimmy G's Carrot Cake,PT45M,PT1H5M,Dessert,372.9,10.6,3.2,62.0,190.0,66.2,3.4,40.9,6.6,,False,False,True,False,False,False
+60,Blueberry Dessert,,PT35M,Dessert,381.1,17.3,8.8,62.1,437.6,54.5,1.6,36.9,3.9,12.0,False,False,True,False,False,False
+61,Brownie Heart Cake,PT42M,PT35M,Dessert,4713.8,286.5,144.2,1097.5,2157.8,509.9,29.0,392.5,71.7,,False,False,True,False,False,False
+69,Chicha Peruana,PT1H50M,PT2H45M,Beverages,21.1,0.3,0.0,0.0,3.6,2.7,1.5,0.0,2.7,,False,False,True,False,False,False
+90,Almond Paste,PT168H,PT15M,Dessert,2123.5,119.8,9.0,0.0,49.1,244.0,22.6,210.7,48.9,,False,False,True,False,False,False
+119,Carrot & Tahini Sandwich,,PT15M,Lunch/Snacks,110.5,7.3,1.0,0.0,53.2,9.8,3.1,2.9,3.2,1.0,False,False,True,False,False,False
+124,Catherine's Excellent Yorkshire Pudding,PT20M,PT15M,Dessert,141.6,2.6,1.1,50.8,73.1,23.4,0.8,0.1,5.5,,False,False,True,False,False,False
+135,Cherry Sandwich Maker Snack,,PT30M,Lunch/Snacks,73.3,0.8,0.2,0.0,171.3,14.3,0.6,1.1,1.9,,False,False,True,False,False,False
+142,Almond Fudge Banana Cake,PT1H,PT50M,Dessert,224.8,9.2,1.8,34.9,246.8,33.9,1.9,21.8,3.8,,False,False,True,False,False,False
+145,Caramel Sultana Square,PT30M,PT20M,Dessert,3770.5,198.6,123.2,742.8,1963.4,468.4,5.1,302.6,44.2,,False,False,True,False,False,False
+147,Campfire Orange Cake,,PT30M,Dessert,332.5,9.6,2.4,0.0,453.6,59.2,2.8,38.3,3.6,6.0,False,False,True,False,False,False
+148,Bugwiches,,PT40M,Lunch/Snacks,84.0,2.0,0.5,0.3,145.9,14.1,0.8,0.7,2.4,1.0,False,False,True,False,False,False
+149,Cheese Rolls,,PT45M,Lunch/Snacks,66.5,0.8,0.2,0.0,127.8,12.7,0.6,1.1,1.9,1.0,False,False,True,False,False,False
+152,Angel Food Cake Waldorf,,PT1H15M,Dessert,613.8,39.9,21.4,122.3,450.4,60.1,2.9,32.9,9.7,8.0,False,False,True,False,False,False
+156,Cold Celery,,PT40M,Lunch/Snacks,135.1,5.3,0.8,0.0,1546.3,19.7,7.8,13.5,5.2,1.0,False,False,True,False,False,False
+157,Coconut-Lemon Macaroons,PT30M,PT35M,Dessert,2495.0,147.0,129.8,0.0,304.0,287.6,38.2,217.9,34.4,,False,False,True,False,False,False
+182,Low-Fat Apple &amp; Apricot,,PT20M,Dessert,164.5,0.3,0.0,0.0,7.9,42.4,2.5,35.5,1.4,4.0,False,False,True,False,False,False

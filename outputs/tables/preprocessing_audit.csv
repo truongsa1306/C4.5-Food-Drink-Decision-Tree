@@ -1,7 +1,7 @@
-step,name,rows_before,rows_after,rows_removed,detail
-1,Source audit,522517,522517,0,"Read 522,517 real rows and 28 source columns; source-level missingness exported."
-2,Target cohort,522517,142079,380438,"Kept exact RecipeCategory values: Beverages, Dessert, Lunch/Snacks, One Dish Meal; mapped to four Class labels."
-3,Recipe ID deduplication,142079,142079,0,Kept the first source row for each RecipeId before any train/test split.
-4,Type and duration conversion,142079,142079,0,Parsed PrepTime and CookTime into minutes; nutrient and serving columns converted to numeric.
-5,Required-field quality filter,142079,75403,66676,"Removed rows with any missing required feature (66,675 rows flagged), any negative numeric feature (2 flagged), or nonpositive servings (0 flagged); flags may overlap."
-6,Balanced modeling sample,75403,2000,73403,Random seed 42; selected up to 500 eligible recipes per class; full eligible cohort preserved in food_cleaned.csv.
+step,name,rows_before,rows_after,rows_removed,columns_before,columns_after,detail
+1,Cleaning,142079,75403,66676,15,15,"Chuẩn hóa khoảng trắng; bỏ RecipeId trùng/thiếu, feature thiếu hoặc không parse được, vô cực, số âm, khẩu phần <= 0. Cờ lỗi có thể chồng lấp. Không cắt ngọn outlier chỉ vì giá trị lớn; không điền bằng thống kê toàn dữ liệu."
+2,Integration,75403,75403,0,15,16,"Chỉ có một CSV nguồn. Ghép bảng ánh xạ 4 category -> Class bằng RecipeCategory, kiểm tra many-to-one và không tăng/mất dòng. Không giả định đã tích hợp reviews hay nguồn bên ngoài."
+3,Transformation,75403,75403,0,16,18,Đổi ISO-8601 PrepTime/CookTime sang phút; đổi trường dinh dưỡng và khẩu phần sang số. Cây dùng thứ tự/ngưỡng nên không cần chuẩn hóa z-score. Giữ cột nguồn để đối chiếu.
+4,Feature engineering & selection,75403,75403,0,18,19,Tạo ứng viên TotalMinutes = PrepMinutes + CookMinutes. Chọn cố định 12 feature theo nội dung và yêu cầu cây; loại nhãn/ID/tên. Chưa dùng kiểm định hoặc importance trên toàn dữ liệu để chọn feature; kiểm tra định lượng chỉ làm trên grow sau splitting.
+5,Reduction,75403,2000,73403,19,16,"Giảm cột về 12 feature + metadata; lấy tối đa 500 mẫu/lớp, seed=42. Giữ cohort đầy đủ trong food_cleaned.csv. Không dùng PCA/LDA; mẫu cân bằng không phản ánh tỷ lệ lớp ngoài đời."
+6,Splitting,2000,2000,0,16,17,"Chia phân tầng: test 20%; development 80%. CV nghiên cứu chỉ chạy trong development, các tập grow/inner-validation/outer-validation được ghi riêng theo từng fold. Cùng RecipeId chỉ ở một tập trong mỗi lượt. Không fit scaler, imputer hoặc chọn feature học từ dữ liệu trước split."

@@ -1,0 +1,2001 @@
+RecipeId,Class,selection_role,final_role
+467240,Main Dish,grow,grow
+153963,Beverage,test,test
+169103,Lunch/Snacks,validation,prune
+339729,Dessert,validation,grow
+385387,Lunch/Snacks,grow,grow
+500588,Lunch/Snacks,grow,grow
+200228,Dessert,test,test
+518555,Main Dish,grow,grow
+490255,Beverage,grow,prune
+200638,Lunch/Snacks,grow,prune
+502664,Beverage,grow,grow
+250206,Lunch/Snacks,test,test
+526057,Lunch/Snacks,test,test
+373143,Dessert,test,test
+252520,Beverage,grow,grow
+280171,Beverage,validation,prune
+332986,Dessert,validation,grow
+148326,Beverage,grow,prune
+216425,Main Dish,test,test
+515761,Main Dish,test,test
+540649,Dessert,grow,grow
+353872,Main Dish,grow,grow
+239701,Main Dish,grow,prune
+228682,Lunch/Snacks,validation,grow
+348841,Main Dish,validation,grow
+433264,Beverage,validation,grow
+291944,Lunch/Snacks,grow,grow
+306401,Dessert,prune,grow
+218412,Dessert,grow,grow
+279598,Beverage,grow,prune
+177436,Dessert,test,test
+335501,Dessert,grow,grow
+152774,Dessert,grow,grow
+290721,Dessert,test,test
+472306,Lunch/Snacks,prune,grow
+103660,Beverage,prune,prune
+366123,Main Dish,validation,grow
+126170,Lunch/Snacks,test,test
+230940,Lunch/Snacks,grow,grow
+479442,Beverage,grow,grow
+201036,Beverage,grow,grow
+58391,Main Dish,grow,prune
+235286,Beverage,validation,grow
+196253,Dessert,grow,grow
+203655,Main Dish,grow,grow
+6474,Dessert,grow,prune
+198932,Dessert,prune,grow
+122301,Dessert,prune,prune
+175888,Beverage,grow,prune
+65393,Main Dish,grow,grow
+428560,Main Dish,grow,prune
+302920,Beverage,grow,grow
+223210,Lunch/Snacks,grow,grow
+156093,Beverage,prune,grow
+297807,Dessert,grow,prune
+32755,Main Dish,validation,grow
+362620,Lunch/Snacks,prune,grow
+305563,Main Dish,test,test
+12757,Lunch/Snacks,validation,grow
+24265,Beverage,validation,grow
+315395,Lunch/Snacks,validation,grow
+441567,Dessert,grow,grow
+382273,Main Dish,validation,grow
+187915,Lunch/Snacks,validation,prune
+182299,Main Dish,validation,grow
+116842,Main Dish,test,test
+468157,Dessert,grow,grow
+128677,Main Dish,grow,grow
+425786,Beverage,prune,prune
+401773,Lunch/Snacks,validation,grow
+481518,Lunch/Snacks,prune,grow
+148963,Beverage,prune,grow
+430759,Lunch/Snacks,prune,grow
+44526,Lunch/Snacks,grow,prune
+353279,Dessert,grow,prune
+58781,Beverage,validation,prune
+92118,Main Dish,grow,grow
+273093,Dessert,grow,grow
+332100,Beverage,prune,grow
+350503,Main Dish,validation,grow
+277436,Beverage,test,test
+161755,Dessert,grow,grow
+165556,Lunch/Snacks,test,test
+125978,Main Dish,validation,grow
+276410,Main Dish,grow,grow
+13700,Lunch/Snacks,test,test
+84904,Main Dish,grow,grow
+87799,Beverage,grow,grow
+531942,Beverage,grow,grow
+87164,Main Dish,prune,prune
+527020,Main Dish,validation,grow
+275955,Main Dish,validation,grow
+225556,Beverage,grow,grow
+349615,Beverage,grow,grow
+110046,Main Dish,grow,grow
+224693,Main Dish,validation,grow
+406885,Dessert,grow,grow
+208172,Lunch/Snacks,grow,grow
+370856,Main Dish,test,test
+211722,Main Dish,test,test
+382250,Dessert,grow,grow
+308071,Dessert,grow,grow
+247780,Beverage,validation,grow
+500987,Lunch/Snacks,grow,grow
+241961,Beverage,validation,grow
+357446,Dessert,test,test
+232637,Dessert,test,test
+186129,Beverage,validation,grow
+220468,Dessert,grow,grow
+425320,Dessert,grow,prune
+391410,Dessert,grow,grow
+207148,Lunch/Snacks,grow,grow
+349879,Lunch/Snacks,validation,grow
+274375,Main Dish,grow,grow
+497876,Dessert,grow,grow
+96481,Beverage,validation,grow
+283248,Lunch/Snacks,validation,prune
+509083,Dessert,prune,grow
+18792,Beverage,prune,grow
+208490,Main Dish,validation,prune
+436585,Main Dish,validation,grow
+503898,Lunch/Snacks,prune,grow
+116011,Lunch/Snacks,grow,grow
+145029,Beverage,grow,prune
+378399,Beverage,grow,grow
+477089,Main Dish,test,test
+476715,Beverage,validation,grow
+355129,Dessert,grow,grow
+9981,Lunch/Snacks,grow,grow
+328230,Beverage,test,test
+526107,Main Dish,test,test
+479040,Main Dish,validation,grow
+171753,Dessert,grow,grow
+56543,Dessert,prune,grow
+42586,Dessert,grow,grow
+313598,Lunch/Snacks,test,test
+55996,Main Dish,grow,prune
+531056,Main Dish,grow,prune
+26270,Main Dish,validation,grow
+238312,Main Dish,grow,grow
+370722,Lunch/Snacks,test,test
+516829,Beverage,grow,grow
+96931,Main Dish,grow,grow
+150180,Dessert,grow,grow
+246192,Main Dish,validation,grow
+99258,Dessert,validation,grow
+43337,Dessert,grow,grow
+388156,Lunch/Snacks,validation,prune
+420634,Beverage,validation,grow
+429279,Beverage,grow,prune
+287825,Main Dish,grow,grow
+279728,Dessert,test,test
+335491,Dessert,test,test
+43049,Lunch/Snacks,grow,grow
+84820,Beverage,grow,grow
+499791,Beverage,validation,grow
+500244,Dessert,prune,grow
+124177,Main Dish,test,test
+189548,Dessert,test,test
+203724,Main Dish,grow,grow
+109001,Dessert,prune,grow
+443617,Dessert,grow,grow
+61974,Beverage,validation,grow
+374406,Lunch/Snacks,validation,grow
+493534,Main Dish,prune,grow
+109813,Lunch/Snacks,test,test
+432911,Main Dish,grow,prune
+441130,Lunch/Snacks,validation,grow
+99431,Beverage,test,test
+356232,Main Dish,test,test
+52405,Lunch/Snacks,grow,prune
+195071,Dessert,grow,grow
+462859,Main Dish,test,test
+459090,Main Dish,validation,grow
+44308,Beverage,validation,grow
+489168,Lunch/Snacks,prune,prune
+332048,Dessert,test,test
+459924,Lunch/Snacks,validation,prune
+428794,Dessert,validation,grow
+347506,Main Dish,grow,grow
+466040,Lunch/Snacks,prune,grow
+296942,Dessert,test,test
+201276,Main Dish,grow,grow
+236912,Lunch/Snacks,grow,grow
+108988,Dessert,validation,grow
+280203,Dessert,grow,grow
+402384,Main Dish,grow,grow
+159803,Main Dish,grow,prune
+37373,Lunch/Snacks,grow,grow
+129694,Lunch/Snacks,grow,prune
+137130,Dessert,grow,grow
+199417,Beverage,grow,grow
+347403,Lunch/Snacks,prune,grow
+408754,Beverage,prune,grow
+343001,Beverage,test,test
+417916,Beverage,test,test
+362339,Lunch/Snacks,test,test
+383259,Dessert,test,test
+368293,Dessert,validation,grow
+218963,Main Dish,grow,grow
+379662,Main Dish,grow,prune
+339722,Dessert,prune,prune
+94606,Beverage,test,test
+374621,Dessert,prune,grow
+275702,Beverage,grow,grow
+364253,Beverage,validation,grow
+161791,Lunch/Snacks,validation,grow
+175978,Lunch/Snacks,grow,prune
+140085,Lunch/Snacks,test,test
+76318,Beverage,validation,grow
+276310,Main Dish,grow,grow
+515507,Beverage,validation,grow
+306323,Beverage,test,test
+511512,Beverage,grow,grow
+92851,Dessert,test,test
+214200,Main Dish,validation,grow
+98748,Lunch/Snacks,grow,grow
+78455,Beverage,test,test
+63009,Beverage,grow,grow
+219533,Lunch/Snacks,test,test
+381062,Dessert,validation,grow
+270161,Beverage,test,test
+446682,Dessert,grow,grow
+235704,Lunch/Snacks,test,test
+497508,Main Dish,test,test
+141042,Main Dish,test,test
+312567,Beverage,grow,prune
+164850,Beverage,prune,grow
+73129,Main Dish,validation,grow
+286467,Beverage,grow,grow
+121193,Main Dish,validation,grow
+517158,Beverage,grow,grow
+143729,Main Dish,validation,prune
+316844,Lunch/Snacks,validation,grow
+49088,Main Dish,validation,prune
+157415,Beverage,grow,grow
+498983,Lunch/Snacks,prune,grow
+176264,Dessert,grow,prune
+339821,Lunch/Snacks,validation,prune
+346274,Dessert,validation,grow
+490661,Dessert,grow,grow
+27923,Main Dish,test,test
+206210,Dessert,test,test
+186840,Dessert,grow,grow
+167237,Lunch/Snacks,grow,grow
+494047,Beverage,test,test
+155518,Dessert,grow,prune
+382371,Main Dish,grow,grow
+171836,Dessert,validation,grow
+536051,Lunch/Snacks,grow,grow
+130962,Lunch/Snacks,grow,grow
+433782,Beverage,prune,prune
+384166,Lunch/Snacks,test,test
+24865,Beverage,prune,grow
+156690,Lunch/Snacks,validation,grow
+18970,Lunch/Snacks,grow,grow
+227718,Dessert,prune,prune
+66724,Dessert,grow,grow
+96346,Main Dish,validation,grow
+24535,Lunch/Snacks,prune,grow
+488883,Beverage,grow,grow
+33420,Main Dish,grow,grow
+229556,Beverage,grow,prune
+78584,Main Dish,prune,prune
+385097,Lunch/Snacks,validation,grow
+144675,Main Dish,grow,grow
+18285,Beverage,grow,grow
+353541,Beverage,grow,grow
+500491,Beverage,grow,grow
+93025,Lunch/Snacks,grow,grow
+41302,Lunch/Snacks,validation,grow
+282192,Main Dish,test,test
+434908,Beverage,validation,grow
+365753,Main Dish,grow,grow
+507826,Main Dish,grow,prune
+370552,Main Dish,test,test
+233759,Dessert,grow,grow
+353605,Beverage,grow,grow
+40866,Lunch/Snacks,grow,prune
+484678,Beverage,validation,grow
+325803,Main Dish,grow,grow
+286593,Lunch/Snacks,grow,grow
+368518,Dessert,validation,grow
+236210,Lunch/Snacks,test,test
+102525,Lunch/Snacks,validation,prune
+328233,Beverage,grow,prune
+68964,Beverage,grow,grow
+225492,Main Dish,grow,prune
+536255,Beverage,grow,grow
+311996,Beverage,validation,grow
+229156,Lunch/Snacks,validation,grow
+490234,Main Dish,grow,grow
+262648,Lunch/Snacks,grow,grow
+422718,Main Dish,test,test
+457593,Dessert,test,test
+327841,Beverage,validation,grow
+147487,Beverage,test,test
+266014,Main Dish,grow,grow
+256595,Main Dish,prune,grow
+374487,Beverage,validation,prune
+367446,Dessert,prune,grow
+464463,Beverage,test,test
+70279,Main Dish,test,test
+536354,Lunch/Snacks,prune,grow
+30261,Dessert,prune,grow
+529993,Main Dish,validation,grow
+460175,Lunch/Snacks,grow,grow
+44527,Lunch/Snacks,grow,grow
+378163,Dessert,grow,grow
+32790,Beverage,test,test
+343633,Lunch/Snacks,grow,grow
+261678,Main Dish,prune,grow
+23892,Lunch/Snacks,validation,grow
+378750,Dessert,validation,grow
+11461,Lunch/Snacks,grow,prune
+291991,Dessert,grow,grow
+309661,Main Dish,grow,grow
+407153,Main Dish,grow,grow
+370378,Main Dish,grow,grow
+347852,Main Dish,prune,grow
+244790,Beverage,grow,grow
+245787,Main Dish,grow,prune
+111334,Beverage,grow,grow
+219809,Beverage,test,test
+27150,Dessert,validation,grow
+137119,Dessert,grow,grow
+282730,Main Dish,test,test
+175674,Dessert,grow,grow
+447710,Main Dish,prune,prune
+489725,Dessert,grow,grow
+432586,Beverage,test,test
+36106,Dessert,validation,grow
+165709,Main Dish,validation,grow
+443857,Dessert,grow,grow
+58848,Beverage,grow,grow
+151028,Main Dish,test,test
+371056,Beverage,validation,grow
+343519,Beverage,validation,prune
+490840,Lunch/Snacks,validation,grow
+391227,Main Dish,test,test
+197360,Lunch/Snacks,test,test
+374459,Beverage,grow,grow
+257871,Main Dish,validation,grow
+389087,Dessert,validation,grow
+227761,Dessert,test,test
+175772,Main Dish,grow,prune
+196356,Beverage,grow,grow
+220813,Main Dish,test,test
+87901,Main Dish,grow,grow
+207549,Dessert,test,test
+232925,Beverage,validation,grow
+219808,Beverage,test,test
+109142,Lunch/Snacks,test,test
+286767,Main Dish,grow,grow
+316721,Beverage,grow,grow
+33808,Dessert,test,test
+402858,Main Dish,grow,grow
+96635,Main Dish,validation,grow
+143296,Lunch/Snacks,test,test
+76404,Lunch/Snacks,test,test
+501887,Beverage,validation,prune
+47605,Beverage,grow,grow
+123059,Dessert,grow,grow
+68869,Beverage,prune,grow
+121958,Dessert,grow,prune
+168981,Beverage,test,test
+324197,Main Dish,grow,prune
+172079,Beverage,prune,grow
+131105,Lunch/Snacks,test,test
+537328,Beverage,grow,grow
+339088,Main Dish,grow,grow
+208469,Main Dish,prune,grow
+520143,Beverage,grow,grow
+153593,Main Dish,grow,grow
+364702,Main Dish,grow,prune
+444155,Main Dish,grow,grow
+311025,Beverage,test,test
+442910,Main Dish,validation,prune
+129303,Main Dish,test,test
+90747,Lunch/Snacks,grow,grow
+525164,Lunch/Snacks,test,test
+261562,Dessert,grow,grow
+378034,Beverage,grow,grow
+375605,Main Dish,validation,grow
+177740,Lunch/Snacks,grow,grow
+128440,Dessert,validation,grow
+17480,Dessert,prune,grow
+501882,Lunch/Snacks,test,test
+309884,Dessert,prune,grow
+212287,Main Dish,grow,grow
+377690,Main Dish,grow,prune
+263319,Main Dish,test,test
+251690,Beverage,grow,prune
+247227,Dessert,grow,grow
+244197,Dessert,grow,grow
+408748,Dessert,grow,grow
+50224,Lunch/Snacks,grow,grow
+350565,Main Dish,grow,grow
+370663,Beverage,validation,grow
+217507,Dessert,grow,grow
+356053,Dessert,test,test
+493113,Beverage,prune,grow
+265182,Dessert,prune,prune
+25132,Dessert,test,test
+347166,Beverage,grow,prune
+531752,Lunch/Snacks,grow,grow
+417682,Main Dish,grow,grow
+210683,Beverage,prune,grow
+293259,Lunch/Snacks,grow,grow
+79181,Lunch/Snacks,prune,grow
+283996,Dessert,test,test
+89727,Dessert,grow,prune
+174498,Main Dish,test,test
+27332,Dessert,test,test
+335810,Beverage,test,test
+32502,Lunch/Snacks,prune,grow
+288645,Beverage,test,test
+519734,Beverage,grow,grow
+298929,Beverage,validation,grow
+264654,Main Dish,grow,grow
+83386,Dessert,grow,grow
+527622,Beverage,prune,grow
+244421,Lunch/Snacks,grow,prune
+278205,Dessert,test,test
+133202,Lunch/Snacks,grow,grow
+45461,Main Dish,grow,prune
+12254,Lunch/Snacks,grow,grow
+29613,Lunch/Snacks,grow,grow
+334389,Lunch/Snacks,validation,grow
+366880,Lunch/Snacks,grow,prune
+450903,Beverage,prune,grow
+438283,Main Dish,validation,grow
+156028,Lunch/Snacks,validation,grow
+291994,Dessert,grow,grow
+172119,Main Dish,prune,grow
+241175,Main Dish,grow,grow
+151245,Lunch/Snacks,grow,grow
+32223,Dessert,prune,grow
+59043,Beverage,grow,grow
+232836,Main Dish,validation,grow
+203784,Beverage,validation,grow
+143278,Beverage,test,test
+345532,Lunch/Snacks,grow,grow
+69947,Dessert,grow,grow
+395006,Lunch/Snacks,validation,grow
+104771,Dessert,grow,grow
+264974,Dessert,validation,prune
+283972,Lunch/Snacks,validation,prune
+471881,Dessert,grow,grow
+168589,Lunch/Snacks,grow,grow
+304986,Beverage,grow,grow
+407196,Lunch/Snacks,grow,grow
+341674,Beverage,grow,grow
+388101,Lunch/Snacks,grow,grow
+453960,Main Dish,grow,grow
+507997,Main Dish,grow,grow
+33610,Beverage,grow,grow
+69738,Main Dish,validation,grow
+231748,Main Dish,test,test
+62885,Beverage,grow,grow
+304652,Beverage,grow,grow
+313268,Beverage,grow,grow
+406218,Dessert,grow,grow
+65162,Lunch/Snacks,grow,prune
+245091,Beverage,prune,grow
+433266,Beverage,grow,grow
+226280,Beverage,test,test
+245463,Dessert,grow,grow
+76353,Beverage,grow,grow
+177223,Dessert,grow,grow
+47435,Beverage,grow,grow
+537534,Dessert,grow,grow
+476567,Dessert,grow,grow
+222522,Lunch/Snacks,grow,grow
+428592,Main Dish,validation,grow
+383011,Beverage,grow,prune
+231596,Dessert,grow,prune
+474175,Beverage,grow,prune
+189540,Beverage,grow,grow
+387001,Lunch/Snacks,grow,grow
+139740,Main Dish,grow,prune
+171882,Lunch/Snacks,grow,grow
+48011,Beverage,grow,grow
+495071,Beverage,test,test
+352363,Lunch/Snacks,validation,prune
+46281,Lunch/Snacks,validation,grow
+415854,Dessert,validation,grow
+306311,Beverage,test,test
+506136,Dessert,test,test
+329172,Beverage,validation,grow
+492449,Main Dish,validation,grow
+263662,Beverage,grow,grow
+304831,Main Dish,validation,grow
+160019,Dessert,grow,prune
+398386,Dessert,prune,prune
+85969,Dessert,validation,grow
+188926,Lunch/Snacks,grow,grow
+360778,Beverage,test,test
+330036,Main Dish,validation,prune
+222498,Dessert,grow,prune
+176353,Main Dish,test,test
+415581,Dessert,grow,grow
+524833,Dessert,prune,grow
+398194,Lunch/Snacks,test,test
+68978,Main Dish,prune,grow
+270274,Main Dish,grow,grow
+362504,Lunch/Snacks,validation,grow
+65905,Beverage,grow,prune
+288382,Main Dish,validation,grow
+92606,Lunch/Snacks,prune,grow
+528439,Beverage,validation,grow
+110156,Beverage,test,test
+358916,Dessert,validation,prune
+103753,Lunch/Snacks,test,test
+492973,Main Dish,grow,grow
+262645,Main Dish,grow,grow
+314277,Dessert,grow,prune
+128060,Beverage,prune,grow
+83808,Main Dish,prune,prune
+407088,Lunch/Snacks,grow,grow
+533647,Main Dish,grow,prune
+255474,Beverage,test,test
+214348,Main Dish,prune,grow
+100013,Dessert,grow,grow
+394958,Dessert,prune,grow
+337636,Dessert,test,test
+57155,Dessert,test,test
+342011,Beverage,prune,grow
+499034,Dessert,prune,grow
+63411,Lunch/Snacks,grow,grow
+139872,Lunch/Snacks,grow,grow
+46089,Main Dish,test,test
+421799,Beverage,grow,grow
+478623,Dessert,grow,grow
+283423,Dessert,grow,prune
+540845,Main Dish,grow,grow
+177683,Main Dish,grow,grow
+541342,Dessert,grow,prune
+274484,Beverage,grow,grow
+60081,Main Dish,grow,grow
+239393,Beverage,test,test
+88262,Lunch/Snacks,grow,grow
+360003,Lunch/Snacks,prune,grow
+138181,Lunch/Snacks,test,test
+541223,Lunch/Snacks,grow,prune
+26242,Dessert,validation,grow
+356105,Dessert,validation,grow
+9014,Main Dish,validation,grow
+278506,Main Dish,prune,grow
+453399,Main Dish,grow,prune
+183278,Dessert,prune,grow
+199243,Beverage,test,test
+155151,Beverage,grow,grow
+512100,Lunch/Snacks,prune,grow
+153106,Beverage,grow,grow
+315500,Lunch/Snacks,test,test
+252621,Main Dish,grow,grow
+210745,Main Dish,validation,grow
+438174,Beverage,grow,grow
+132025,Main Dish,test,test
+443632,Beverage,prune,grow
+199754,Main Dish,grow,grow
+142383,Dessert,grow,prune
+439876,Dessert,grow,grow
+398633,Dessert,grow,grow
+229637,Lunch/Snacks,validation,grow
+436452,Main Dish,validation,grow
+119687,Dessert,prune,prune
+170888,Lunch/Snacks,test,test
+447929,Beverage,test,test
+65498,Lunch/Snacks,prune,grow
+528267,Lunch/Snacks,test,test
+370001,Lunch/Snacks,prune,prune
+272673,Lunch/Snacks,grow,grow
+217549,Beverage,test,test
+219226,Lunch/Snacks,prune,grow
+363931,Dessert,grow,grow
+507879,Lunch/Snacks,validation,grow
+442349,Main Dish,prune,grow
+54333,Main Dish,grow,grow
+465816,Lunch/Snacks,test,test
+208014,Main Dish,grow,grow
+71298,Lunch/Snacks,prune,prune
+98738,Beverage,grow,grow
+30905,Dessert,grow,grow
+279144,Beverage,prune,grow
+373788,Lunch/Snacks,grow,prune
+75759,Main Dish,prune,prune
+487453,Beverage,grow,grow
+382681,Beverage,grow,grow
+479656,Main Dish,validation,grow
+339491,Dessert,grow,grow
+466394,Main Dish,validation,grow
+89935,Lunch/Snacks,grow,grow
+354297,Main Dish,grow,grow
+461911,Beverage,grow,grow
+445264,Main Dish,test,test
+55051,Main Dish,test,test
+236421,Dessert,test,test
+237847,Dessert,grow,grow
+397485,Dessert,test,test
+123637,Dessert,prune,grow
+44717,Dessert,test,test
+53154,Lunch/Snacks,test,test
+61180,Lunch/Snacks,grow,prune
+347057,Lunch/Snacks,test,test
+275620,Lunch/Snacks,prune,grow
+18728,Lunch/Snacks,grow,grow
+176209,Beverage,grow,prune
+401108,Main Dish,grow,grow
+268446,Lunch/Snacks,test,test
+243308,Dessert,grow,grow
+97719,Dessert,test,test
+16959,Lunch/Snacks,validation,grow
+207885,Main Dish,prune,grow
+458801,Main Dish,validation,prune
+191678,Lunch/Snacks,validation,grow
+112132,Lunch/Snacks,grow,grow
+304389,Dessert,grow,grow
+217623,Dessert,grow,grow
+133499,Main Dish,validation,prune
+432716,Lunch/Snacks,grow,prune
+358242,Dessert,test,test
+489644,Dessert,validation,grow
+232057,Main Dish,grow,grow
+254173,Main Dish,test,test
+15006,Lunch/Snacks,validation,grow
+422806,Lunch/Snacks,grow,grow
+129038,Beverage,grow,grow
+274800,Lunch/Snacks,test,test
+306959,Beverage,test,test
+100550,Main Dish,test,test
+196354,Beverage,grow,grow
+438679,Lunch/Snacks,grow,prune
+147782,Beverage,validation,grow
+228239,Dessert,grow,grow
+326023,Main Dish,grow,grow
+511023,Main Dish,validation,grow
+12058,Beverage,validation,grow
+69608,Lunch/Snacks,validation,grow
+458377,Main Dish,validation,grow
+343944,Beverage,grow,prune
+252743,Dessert,validation,grow
+280080,Main Dish,grow,grow
+130438,Main Dish,validation,grow
+111313,Main Dish,grow,grow
+277683,Beverage,test,test
+500574,Dessert,grow,prune
+497173,Lunch/Snacks,grow,grow
+32923,Lunch/Snacks,validation,grow
+388086,Main Dish,grow,grow
+73881,Lunch/Snacks,grow,grow
+163069,Lunch/Snacks,grow,grow
+461739,Lunch/Snacks,prune,grow
+317078,Main Dish,test,test
+40864,Beverage,prune,grow
+163999,Lunch/Snacks,grow,prune
+31457,Main Dish,test,test
+459510,Dessert,test,test
+211500,Dessert,validation,prune
+320509,Beverage,test,test
+233846,Dessert,validation,prune
+172005,Lunch/Snacks,test,test
+251650,Beverage,grow,grow
+29554,Lunch/Snacks,grow,grow
+41182,Main Dish,grow,grow
+500313,Beverage,test,test
+225559,Main Dish,validation,grow
+106899,Beverage,validation,grow
+298002,Beverage,validation,grow
+496726,Dessert,prune,grow
+85995,Main Dish,prune,grow
+479057,Dessert,validation,grow
+237407,Dessert,grow,grow
+258408,Beverage,test,test
+340206,Beverage,grow,grow
+60111,Lunch/Snacks,prune,grow
+522692,Beverage,grow,grow
+324371,Dessert,validation,prune
+333615,Main Dish,grow,grow
+27084,Lunch/Snacks,validation,grow
+207423,Lunch/Snacks,test,test
+289004,Dessert,prune,grow
+208966,Main Dish,test,test
+291902,Main Dish,grow,grow
+360413,Main Dish,validation,grow
+211243,Main Dish,test,test
+320630,Main Dish,grow,prune
+119505,Lunch/Snacks,grow,grow
+526753,Main Dish,prune,grow
+222615,Beverage,test,test
+346934,Beverage,grow,grow
+526900,Dessert,test,test
+376918,Lunch/Snacks,grow,grow
+527774,Lunch/Snacks,test,test
+401668,Main Dish,grow,grow
+374999,Beverage,test,test
+460597,Lunch/Snacks,test,test
+65738,Dessert,grow,prune
+520890,Beverage,grow,grow
+415711,Main Dish,prune,prune
+352778,Main Dish,prune,grow
+507434,Beverage,grow,grow
+151718,Main Dish,grow,prune
+200620,Beverage,grow,grow
+124835,Main Dish,grow,grow
+463626,Dessert,prune,prune
+468007,Dessert,prune,prune
+218913,Beverage,test,test
+343840,Beverage,grow,grow
+269391,Dessert,validation,prune
+137660,Lunch/Snacks,grow,grow
+265666,Dessert,grow,grow
+414475,Beverage,grow,prune
+356775,Dessert,test,test
+192521,Dessert,prune,prune
+319752,Main Dish,grow,grow
+272039,Beverage,grow,grow
+532197,Beverage,test,test
+199785,Lunch/Snacks,grow,grow
+433268,Beverage,test,test
+19382,Main Dish,grow,grow
+333792,Beverage,validation,grow
+397950,Main Dish,test,test
+439207,Lunch/Snacks,grow,grow
+332441,Dessert,prune,grow
+70136,Beverage,grow,grow
+512287,Dessert,grow,grow
+392868,Dessert,grow,prune
+70392,Dessert,validation,prune
+125458,Beverage,validation,grow
+413670,Dessert,prune,grow
+540542,Beverage,grow,grow
+105785,Dessert,test,test
+65741,Lunch/Snacks,test,test
+292040,Dessert,grow,grow
+185649,Main Dish,test,test
+304376,Lunch/Snacks,grow,grow
+234975,Beverage,validation,prune
+479729,Dessert,test,test
+474726,Beverage,test,test
+108522,Lunch/Snacks,validation,grow
+226234,Beverage,grow,grow
+376926,Beverage,test,test
+433177,Beverage,validation,grow
+195299,Beverage,grow,prune
+451999,Beverage,validation,grow
+259266,Dessert,grow,grow
+233724,Lunch/Snacks,test,test
+213885,Lunch/Snacks,validation,grow
+119025,Lunch/Snacks,grow,grow
+459840,Lunch/Snacks,grow,grow
+38871,Main Dish,test,test
+228302,Dessert,validation,grow
+361516,Main Dish,test,test
+441778,Beverage,test,test
+277597,Lunch/Snacks,validation,grow
+289930,Main Dish,grow,grow
+505718,Dessert,prune,grow
+43746,Lunch/Snacks,grow,grow
+305112,Main Dish,grow,grow
+92116,Dessert,grow,grow
+511513,Beverage,grow,grow
+239755,Lunch/Snacks,prune,grow
+400477,Main Dish,validation,grow
+485718,Lunch/Snacks,test,test
+378731,Main Dish,grow,prune
+301863,Lunch/Snacks,grow,grow
+74206,Dessert,grow,grow
+519097,Lunch/Snacks,grow,grow
+197195,Beverage,validation,grow
+29700,Lunch/Snacks,grow,grow
+179290,Lunch/Snacks,validation,grow
+324081,Lunch/Snacks,test,test
+504507,Beverage,prune,grow
+293761,Beverage,grow,grow
+121631,Main Dish,test,test
+377645,Lunch/Snacks,validation,grow
+190700,Beverage,grow,grow
+47859,Beverage,prune,grow
+237565,Dessert,test,test
+276213,Beverage,prune,grow
+214899,Dessert,test,test
+374700,Dessert,grow,grow
+350540,Beverage,grow,grow
+263846,Lunch/Snacks,grow,grow
+20521,Dessert,grow,grow
+91059,Dessert,prune,grow
+312445,Lunch/Snacks,test,test
+171035,Dessert,validation,grow
+172734,Lunch/Snacks,test,test
+61681,Main Dish,grow,grow
+171660,Dessert,test,test
+342589,Lunch/Snacks,validation,grow
+29620,Beverage,grow,grow
+61632,Dessert,test,test
+128495,Beverage,grow,grow
+246391,Lunch/Snacks,test,test
+16991,Lunch/Snacks,grow,grow
+484901,Beverage,validation,grow
+219987,Dessert,grow,grow
+194701,Lunch/Snacks,validation,grow
+259265,Beverage,prune,grow
+14939,Beverage,grow,prune
+154627,Main Dish,grow,prune
+211466,Dessert,grow,grow
+477504,Beverage,validation,grow
+98852,Main Dish,prune,grow
+540631,Dessert,grow,grow
+447241,Dessert,validation,grow
+312704,Main Dish,grow,prune
+306850,Beverage,grow,prune
+108622,Lunch/Snacks,validation,grow
+166729,Beverage,test,test
+336577,Main Dish,test,test
+315452,Lunch/Snacks,grow,grow
+148169,Main Dish,grow,grow
+206212,Main Dish,prune,grow
+39051,Lunch/Snacks,validation,grow
+467949,Lunch/Snacks,grow,grow
+140989,Main Dish,validation,grow
+335571,Dessert,grow,grow
+522079,Main Dish,validation,grow
+478370,Dessert,prune,grow
+526095,Dessert,prune,grow
+319480,Beverage,validation,grow
+70061,Main Dish,test,test
+145700,Lunch/Snacks,validation,prune
+516515,Beverage,grow,grow
+519643,Dessert,grow,grow
+410186,Lunch/Snacks,prune,grow
+467269,Beverage,grow,grow
+252129,Dessert,validation,prune
+243595,Dessert,validation,grow
+72189,Dessert,grow,prune
+277208,Dessert,grow,grow
+169872,Beverage,test,test
+16553,Lunch/Snacks,validation,grow
+323404,Beverage,grow,grow
+227243,Lunch/Snacks,grow,grow
+236992,Dessert,grow,grow
+517800,Dessert,grow,grow
+264442,Main Dish,grow,grow
+213936,Dessert,validation,grow
+10460,Dessert,grow,grow
+301633,Dessert,grow,grow
+518719,Beverage,grow,grow
+63611,Main Dish,test,test
+351923,Lunch/Snacks,validation,grow
+299379,Beverage,validation,grow
+226483,Lunch/Snacks,grow,grow
+98434,Dessert,test,test
+369790,Dessert,grow,prune
+185636,Dessert,validation,grow
+315533,Dessert,test,test
+497435,Lunch/Snacks,validation,grow
+511835,Main Dish,test,test
+465444,Dessert,grow,grow
+534272,Beverage,validation,prune
+50427,Main Dish,grow,grow
+325094,Dessert,grow,grow
+203309,Beverage,test,test
+468507,Beverage,prune,grow
+349951,Lunch/Snacks,validation,prune
+108607,Main Dish,grow,grow
+472690,Beverage,prune,grow
+134245,Beverage,test,test
+164520,Main Dish,grow,grow
+353748,Beverage,grow,grow
+310725,Main Dish,validation,grow
+533454,Dessert,validation,grow
+366508,Lunch/Snacks,grow,grow
+452403,Main Dish,grow,grow
+366276,Lunch/Snacks,test,test
+447506,Beverage,grow,grow
+247217,Dessert,validation,grow
+185162,Beverage,grow,grow
+247961,Beverage,grow,prune
+421319,Dessert,grow,grow
+400951,Lunch/Snacks,validation,grow
+309240,Main Dish,prune,grow
+133317,Lunch/Snacks,grow,grow
+111724,Main Dish,test,test
+180540,Lunch/Snacks,validation,grow
+344585,Dessert,grow,grow
+29388,Main Dish,grow,grow
+280105,Dessert,grow,prune
+360509,Lunch/Snacks,grow,prune
+138012,Dessert,validation,grow
+41552,Beverage,grow,grow
+87894,Main Dish,grow,grow
+353630,Lunch/Snacks,grow,grow
+28176,Dessert,validation,grow
+168669,Beverage,prune,grow
+482983,Dessert,grow,grow
+464000,Lunch/Snacks,grow,grow
+408944,Dessert,grow,grow
+450476,Lunch/Snacks,validation,grow
+159382,Dessert,validation,grow
+531189,Beverage,test,test
+321505,Dessert,grow,grow
+313654,Lunch/Snacks,prune,grow
+18520,Main Dish,grow,grow
+456157,Beverage,grow,grow
+150004,Beverage,validation,grow
+288480,Main Dish,test,test
+347892,Main Dish,validation,grow
+21954,Beverage,test,test
+390128,Lunch/Snacks,test,test
+349387,Lunch/Snacks,grow,prune
+299099,Lunch/Snacks,validation,grow
+96981,Main Dish,validation,grow
+500489,Lunch/Snacks,validation,prune
+323091,Lunch/Snacks,grow,prune
+194202,Beverage,prune,grow
+403264,Dessert,validation,grow
+282774,Beverage,grow,grow
+157649,Lunch/Snacks,validation,grow
+189162,Main Dish,grow,grow
+99575,Main Dish,validation,grow
+146635,Main Dish,grow,grow
+60875,Lunch/Snacks,validation,grow
+72632,Dessert,grow,grow
+188618,Dessert,grow,grow
+340280,Beverage,grow,prune
+351370,Main Dish,prune,grow
+476989,Dessert,prune,prune
+457353,Dessert,test,test
+470617,Dessert,test,test
+165351,Main Dish,prune,grow
+120547,Lunch/Snacks,prune,prune
+18797,Main Dish,validation,prune
+94153,Lunch/Snacks,prune,grow
+475872,Main Dish,validation,prune
+414670,Beverage,test,test
+206655,Beverage,grow,grow
+518610,Beverage,grow,prune
+91875,Lunch/Snacks,grow,prune
+54421,Beverage,grow,prune
+313295,Lunch/Snacks,grow,prune
+433254,Main Dish,grow,grow
+85253,Lunch/Snacks,grow,prune
+328001,Dessert,grow,prune
+383417,Lunch/Snacks,grow,grow
+36025,Lunch/Snacks,prune,grow
+340584,Main Dish,grow,grow
+243188,Main Dish,grow,grow
+481763,Main Dish,test,test
+306477,Dessert,validation,grow
+405741,Main Dish,grow,grow
+337044,Lunch/Snacks,prune,grow
+466251,Beverage,grow,grow
+409190,Lunch/Snacks,validation,grow
+238624,Beverage,validation,grow
+419026,Main Dish,test,test
+414839,Lunch/Snacks,grow,grow
+500646,Main Dish,grow,grow
+347698,Beverage,test,test
+224010,Beverage,validation,grow
+493214,Main Dish,test,test
+146667,Beverage,validation,grow
+188798,Dessert,grow,grow
+197150,Lunch/Snacks,validation,grow
+517138,Beverage,grow,grow
+45797,Lunch/Snacks,grow,grow
+239962,Main Dish,grow,grow
+410770,Dessert,grow,grow
+192600,Dessert,prune,grow
+75602,Beverage,test,test
+241316,Dessert,prune,grow
+319353,Dessert,prune,grow
+466532,Main Dish,grow,grow
+287308,Beverage,grow,grow
+538560,Dessert,grow,grow
+388445,Main Dish,prune,prune
+526932,Dessert,grow,prune
+124521,Beverage,grow,grow
+250050,Main Dish,prune,prune
+246775,Main Dish,grow,prune
+230683,Lunch/Snacks,grow,grow
+205035,Dessert,grow,grow
+345593,Beverage,test,test
+317054,Main Dish,prune,grow
+348832,Dessert,grow,prune
+422227,Beverage,test,test
+48208,Dessert,grow,grow
+368166,Dessert,grow,grow
+193986,Main Dish,grow,grow
+424414,Lunch/Snacks,grow,grow
+314262,Beverage,grow,grow
+287048,Beverage,grow,grow
+511258,Main Dish,grow,grow
+396515,Beverage,prune,grow
+427923,Lunch/Snacks,grow,grow
+213585,Main Dish,test,test
+452718,Beverage,prune,grow
+474108,Main Dish,validation,grow
+160482,Dessert,grow,grow
+304967,Lunch/Snacks,grow,grow
+474167,Beverage,prune,grow
+354153,Beverage,grow,grow
+396445,Dessert,grow,grow
+264512,Dessert,grow,grow
+273014,Dessert,grow,prune
+188236,Dessert,test,test
+211586,Dessert,prune,prune
+243039,Main Dish,test,test
+27744,Lunch/Snacks,grow,grow
+218499,Main Dish,grow,grow
+417577,Dessert,grow,grow
+535351,Beverage,validation,prune
+429032,Lunch/Snacks,grow,grow
+309715,Lunch/Snacks,grow,grow
+76906,Beverage,grow,grow
+380192,Beverage,grow,prune
+257572,Beverage,grow,grow
+471460,Beverage,validation,prune
+323630,Lunch/Snacks,grow,prune
+331907,Dessert,grow,grow
+455271,Beverage,test,test
+243130,Beverage,prune,grow
+85953,Dessert,validation,grow
+375003,Beverage,validation,prune
+431256,Dessert,validation,grow
+291832,Lunch/Snacks,test,test
+349612,Lunch/Snacks,prune,grow
+225133,Main Dish,grow,grow
+102301,Dessert,prune,grow
+52264,Lunch/Snacks,test,test
+13782,Main Dish,grow,grow
+345382,Main Dish,prune,grow
+310217,Dessert,validation,grow
+133759,Lunch/Snacks,validation,grow
+177400,Beverage,grow,grow
+229895,Dessert,prune,grow
+538852,Main Dish,validation,grow
+378952,Beverage,grow,prune
+198958,Dessert,validation,prune
+529639,Main Dish,test,test
+321210,Dessert,grow,grow
+45858,Lunch/Snacks,grow,grow
+531997,Lunch/Snacks,test,test
+133273,Beverage,validation,grow
+284145,Lunch/Snacks,grow,grow
+142766,Lunch/Snacks,grow,grow
+416023,Lunch/Snacks,validation,grow
+364678,Beverage,grow,grow
+326624,Beverage,grow,grow
+345033,Beverage,test,test
+129465,Dessert,validation,grow
+111187,Dessert,validation,prune
+239216,Lunch/Snacks,grow,grow
+457259,Beverage,prune,grow
+177179,Main Dish,test,test
+17745,Main Dish,grow,grow
+469427,Main Dish,grow,prune
+365046,Main Dish,grow,prune
+278717,Main Dish,test,test
+367881,Lunch/Snacks,test,test
+385530,Beverage,validation,grow
+208333,Main Dish,prune,grow
+530723,Main Dish,grow,grow
+383180,Lunch/Snacks,prune,grow
+51303,Lunch/Snacks,grow,grow
+88864,Lunch/Snacks,grow,prune
+285987,Lunch/Snacks,grow,prune
+70213,Main Dish,grow,grow
+472460,Dessert,validation,grow
+199558,Beverage,validation,grow
+124894,Beverage,grow,prune
+319146,Beverage,validation,prune
+149015,Lunch/Snacks,validation,grow
+291068,Dessert,validation,grow
+85526,Main Dish,grow,grow
+360189,Beverage,grow,grow
+270486,Dessert,test,test
+486972,Beverage,test,test
+70586,Dessert,grow,grow
+428013,Dessert,test,test
+146563,Beverage,grow,grow
+33033,Dessert,grow,grow
+430522,Lunch/Snacks,test,test
+99119,Beverage,prune,grow
+172699,Beverage,grow,grow
+205091,Main Dish,grow,grow
+264298,Beverage,prune,prune
+368026,Beverage,grow,grow
+100120,Lunch/Snacks,grow,grow
+190809,Beverage,validation,prune
+180162,Beverage,validation,grow
+278939,Main Dish,grow,grow
+244405,Lunch/Snacks,grow,grow
+340819,Dessert,grow,grow
+346029,Main Dish,grow,grow
+513403,Main Dish,grow,prune
+299883,Main Dish,test,test
+340125,Dessert,grow,grow
+405975,Beverage,validation,prune
+177667,Dessert,grow,grow
+293570,Main Dish,validation,grow
+450079,Dessert,test,test
+186352,Main Dish,grow,grow
+242223,Dessert,grow,grow
+84207,Lunch/Snacks,prune,prune
+121483,Lunch/Snacks,grow,grow
+348407,Lunch/Snacks,grow,grow
+26819,Beverage,test,test
+88697,Lunch/Snacks,grow,grow
+268073,Beverage,grow,prune
+34877,Dessert,validation,prune
+517881,Beverage,test,test
+512567,Lunch/Snacks,test,test
+523345,Beverage,grow,grow
+188168,Lunch/Snacks,grow,grow
+135163,Lunch/Snacks,test,test
+403615,Dessert,test,test
+147642,Main Dish,grow,grow
+46917,Beverage,grow,grow
+93752,Beverage,validation,grow
+400147,Beverage,test,test
+28715,Beverage,grow,grow
+220178,Beverage,grow,prune
+148045,Dessert,prune,grow
+133909,Beverage,validation,grow
+89441,Main Dish,validation,grow
+82081,Main Dish,validation,prune
+275272,Beverage,prune,grow
+421499,Beverage,prune,prune
+403225,Dessert,grow,grow
+206416,Dessert,grow,grow
+165469,Beverage,validation,prune
+345227,Beverage,test,test
+462285,Main Dish,prune,grow
+428025,Main Dish,grow,grow
+329984,Dessert,grow,grow
+42950,Main Dish,grow,grow
+224113,Dessert,grow,grow
+491241,Beverage,grow,grow
+56935,Beverage,validation,grow
+351888,Beverage,test,test
+434973,Main Dish,validation,prune
+339588,Dessert,grow,grow
+361495,Lunch/Snacks,grow,grow
+508636,Beverage,validation,grow
+153932,Main Dish,test,test
+104370,Dessert,validation,grow
+495746,Lunch/Snacks,grow,grow
+468652,Beverage,test,test
+492311,Beverage,grow,grow
+104291,Beverage,prune,grow
+141578,Main Dish,grow,grow
+124614,Lunch/Snacks,validation,prune
+323139,Dessert,grow,grow
+207089,Main Dish,prune,grow
+143682,Main Dish,test,test
+118211,Main Dish,validation,grow
+192024,Dessert,test,test
+121584,Dessert,validation,grow
+450035,Beverage,grow,prune
+127570,Beverage,validation,prune
+224296,Main Dish,test,test
+46347,Beverage,grow,grow
+138896,Lunch/Snacks,validation,grow
+229015,Beverage,grow,grow
+227703,Main Dish,grow,grow
+225667,Dessert,test,test
+52147,Beverage,grow,grow
+140394,Lunch/Snacks,grow,prune
+199369,Main Dish,validation,grow
+474183,Beverage,grow,grow
+307153,Beverage,grow,grow
+28816,Lunch/Snacks,test,test
+390664,Main Dish,grow,prune
+78149,Beverage,validation,grow
+431474,Dessert,grow,grow
+497775,Main Dish,validation,grow
+152370,Main Dish,test,test
+455009,Beverage,prune,grow
+491960,Lunch/Snacks,grow,prune
+12401,Lunch/Snacks,grow,prune
+111998,Lunch/Snacks,test,test
+536948,Lunch/Snacks,grow,grow
+500023,Beverage,grow,prune
+193692,Lunch/Snacks,grow,grow
+487938,Dessert,grow,grow
+234179,Main Dish,test,test
+216450,Lunch/Snacks,grow,grow
+144548,Dessert,grow,grow
+487770,Main Dish,validation,grow
+427064,Lunch/Snacks,grow,prune
+190026,Main Dish,grow,grow
+148672,Lunch/Snacks,grow,grow
+401537,Beverage,grow,grow
+179055,Main Dish,prune,grow
+237316,Lunch/Snacks,test,test
+465028,Lunch/Snacks,grow,grow
+344196,Beverage,test,test
+296486,Dessert,validation,grow
+199042,Lunch/Snacks,validation,grow
+322688,Dessert,grow,prune
+295461,Beverage,grow,grow
+305863,Dessert,test,test
+335397,Lunch/Snacks,grow,grow
+353569,Beverage,validation,grow
+315159,Beverage,validation,grow
+288292,Lunch/Snacks,prune,grow
+337956,Beverage,grow,grow
+515823,Lunch/Snacks,validation,prune
+129571,Lunch/Snacks,grow,grow
+214523,Main Dish,test,test
+278540,Lunch/Snacks,grow,prune
+115911,Main Dish,grow,grow
+389459,Lunch/Snacks,test,test
+480072,Beverage,test,test
+360649,Beverage,test,test
+41139,Dessert,grow,grow
+442328,Beverage,grow,grow
+379754,Dessert,test,test
+49174,Beverage,prune,grow
+487765,Dessert,test,test
+165890,Dessert,test,test
+199445,Main Dish,validation,prune
+352894,Lunch/Snacks,grow,grow
+464922,Beverage,test,test
+501662,Lunch/Snacks,validation,grow
+66265,Main Dish,test,test
+243955,Lunch/Snacks,validation,grow
+356284,Dessert,prune,grow
+223550,Dessert,grow,grow
+153292,Dessert,prune,prune
+360538,Main Dish,grow,prune
+170482,Dessert,grow,grow
+304414,Dessert,grow,grow
+397657,Dessert,grow,grow
+144557,Lunch/Snacks,grow,grow
+476207,Dessert,prune,grow
+288450,Lunch/Snacks,test,test
+374876,Lunch/Snacks,test,test
+196576,Lunch/Snacks,validation,grow
+346117,Lunch/Snacks,grow,grow
+74086,Beverage,prune,grow
+14307,Dessert,validation,grow
+450277,Main Dish,test,test
+142187,Beverage,grow,grow
+436842,Dessert,grow,grow
+331865,Dessert,validation,grow
+280902,Dessert,validation,grow
+133033,Lunch/Snacks,test,test
+243607,Dessert,grow,grow
+84356,Main Dish,grow,grow
+378945,Lunch/Snacks,prune,grow
+90681,Main Dish,grow,grow
+91498,Lunch/Snacks,validation,grow
+285622,Main Dish,grow,grow
+487782,Lunch/Snacks,grow,grow
+245593,Main Dish,grow,prune
+497402,Main Dish,grow,grow
+228645,Lunch/Snacks,grow,grow
+250430,Dessert,test,test
+48082,Beverage,grow,prune
+74735,Lunch/Snacks,test,test
+42992,Dessert,grow,prune
+231717,Lunch/Snacks,grow,grow
+405437,Dessert,prune,grow
+351920,Main Dish,grow,grow
+204352,Beverage,prune,prune
+353588,Beverage,grow,grow
+77839,Lunch/Snacks,prune,prune
+463736,Dessert,validation,prune
+54334,Main Dish,grow,grow
+234598,Dessert,test,test
+15441,Lunch/Snacks,test,test
+300286,Dessert,test,test
+349010,Main Dish,grow,prune
+474368,Beverage,grow,grow
+110125,Beverage,grow,grow
+76682,Lunch/Snacks,grow,grow
+95355,Dessert,validation,grow
+449344,Dessert,test,test
+502282,Main Dish,prune,grow
+525719,Beverage,grow,grow
+450743,Lunch/Snacks,grow,grow
+140342,Lunch/Snacks,test,test
+364076,Main Dish,grow,grow
+199334,Dessert,grow,grow
+213104,Beverage,grow,grow
+309341,Lunch/Snacks,grow,prune
+15292,Beverage,test,test
+62354,Dessert,grow,prune
+50337,Beverage,grow,prune
+164573,Main Dish,test,test
+322381,Lunch/Snacks,grow,grow
+322489,Dessert,grow,grow
+304156,Lunch/Snacks,grow,grow
+513508,Main Dish,validation,grow
+513388,Lunch/Snacks,test,test
+204881,Lunch/Snacks,validation,prune
+212084,Main Dish,grow,grow
+355484,Main Dish,grow,grow
+402328,Beverage,grow,grow
+460862,Beverage,grow,grow
+194400,Lunch/Snacks,grow,grow
+447510,Beverage,grow,grow
+510397,Lunch/Snacks,test,test
+439205,Lunch/Snacks,grow,grow
+422770,Main Dish,prune,grow
+68439,Dessert,grow,grow
+511930,Beverage,validation,grow
+222702,Lunch/Snacks,grow,grow
+149062,Lunch/Snacks,grow,grow
+100725,Lunch/Snacks,test,test
+85878,Main Dish,grow,grow
+80548,Dessert,grow,grow
+252237,Beverage,grow,grow
+213000,Dessert,grow,grow
+11684,Lunch/Snacks,grow,grow
+137588,Lunch/Snacks,prune,grow
+427164,Dessert,validation,grow
+259680,Dessert,test,test
+267370,Dessert,validation,prune
+81701,Beverage,grow,grow
+499416,Dessert,test,test
+295040,Main Dish,grow,prune
+271825,Main Dish,grow,grow
+197640,Lunch/Snacks,validation,grow
+225456,Lunch/Snacks,validation,grow
+450490,Lunch/Snacks,validation,grow
+100700,Main Dish,validation,grow
+290504,Dessert,test,test
+391478,Lunch/Snacks,prune,prune
+510191,Lunch/Snacks,grow,prune
+299404,Beverage,grow,grow
+456004,Main Dish,grow,grow
+540350,Dessert,grow,prune
+476150,Lunch/Snacks,validation,grow
+43710,Lunch/Snacks,test,test
+105327,Dessert,grow,grow
+501442,Dessert,grow,grow
+297669,Lunch/Snacks,grow,grow
+11072,Lunch/Snacks,validation,grow
+519109,Main Dish,validation,grow
+284360,Lunch/Snacks,grow,grow
+213928,Dessert,test,test
+230039,Main Dish,validation,grow
+343698,Dessert,grow,prune
+516044,Dessert,test,test
+119102,Dessert,validation,grow
+273047,Beverage,grow,grow
+114107,Beverage,validation,grow
+219013,Beverage,test,test
+75002,Main Dish,grow,grow
+125593,Beverage,validation,grow
+253157,Beverage,grow,grow
+460984,Beverage,grow,grow
+77779,Lunch/Snacks,grow,grow
+120099,Main Dish,validation,grow
+294263,Lunch/Snacks,grow,grow
+162701,Lunch/Snacks,grow,grow
+109638,Dessert,test,test
+444035,Beverage,prune,grow
+215730,Lunch/Snacks,prune,prune
+154481,Dessert,validation,grow
+306139,Lunch/Snacks,grow,grow
+383169,Main Dish,grow,grow
+49933,Beverage,grow,grow
+280036,Beverage,test,test
+359819,Main Dish,validation,prune
+391560,Dessert,validation,grow
+492656,Main Dish,test,test
+226260,Lunch/Snacks,grow,grow
+477544,Dessert,test,test
+63854,Main Dish,grow,grow
+188361,Dessert,test,test
+541166,Beverage,validation,grow
+475535,Dessert,validation,grow
+388775,Beverage,validation,prune
+485016,Dessert,grow,grow
+242541,Dessert,grow,grow
+132127,Main Dish,validation,grow
+501089,Main Dish,grow,grow
+27929,Dessert,grow,grow
+174016,Beverage,grow,grow
+332093,Lunch/Snacks,test,test
+98319,Dessert,grow,grow
+310847,Main Dish,grow,grow
+493100,Dessert,grow,grow
+231864,Beverage,validation,grow
+395390,Beverage,grow,grow
+178051,Main Dish,grow,grow
+140133,Dessert,grow,prune
+271445,Dessert,validation,grow
+183187,Main Dish,validation,prune
+184346,Beverage,grow,grow
+321352,Dessert,grow,grow
+222975,Main Dish,validation,grow
+466712,Main Dish,validation,grow
+58532,Dessert,test,test
+276597,Beverage,test,test
+352463,Lunch/Snacks,grow,prune
+71230,Lunch/Snacks,grow,prune
+272875,Beverage,grow,grow
+499269,Beverage,grow,grow
+540964,Beverage,test,test
+184034,Lunch/Snacks,test,test
+238901,Lunch/Snacks,test,test
+433450,Main Dish,test,test
+156102,Dessert,grow,grow
+337668,Main Dish,grow,grow
+149799,Main Dish,prune,grow
+98015,Dessert,test,test
+412965,Dessert,validation,grow
+280120,Beverage,grow,grow
+122645,Dessert,validation,grow
+492248,Main Dish,test,test
+287472,Beverage,validation,grow
+233789,Beverage,grow,grow
+466511,Main Dish,prune,grow
+235026,Lunch/Snacks,prune,grow
+359857,Dessert,grow,grow
+311556,Lunch/Snacks,validation,grow
+109431,Lunch/Snacks,prune,grow
+50525,Dessert,grow,grow
+225686,Main Dish,prune,grow
+425145,Dessert,grow,grow
+444326,Lunch/Snacks,prune,prune
+390906,Lunch/Snacks,grow,prune
+277093,Lunch/Snacks,grow,grow
+260252,Main Dish,test,test
+135782,Dessert,grow,grow
+222991,Beverage,validation,prune
+409791,Beverage,grow,grow
+20433,Lunch/Snacks,prune,prune
+366540,Lunch/Snacks,grow,grow
+71462,Main Dish,validation,grow
+386630,Beverage,test,test
+474366,Beverage,grow,grow
+65306,Beverage,validation,grow
+68332,Beverage,test,test
+235441,Dessert,grow,grow
+323983,Lunch/Snacks,grow,grow
+514623,Main Dish,validation,grow
+360853,Lunch/Snacks,test,test
+352998,Main Dish,grow,grow
+252003,Beverage,grow,grow
+424057,Lunch/Snacks,grow,prune
+185319,Lunch/Snacks,test,test
+201602,Lunch/Snacks,grow,grow
+249954,Main Dish,grow,grow
+184893,Lunch/Snacks,grow,grow
+329731,Dessert,validation,grow
+120944,Main Dish,prune,grow
+260047,Dessert,grow,grow
+520228,Beverage,test,test
+309624,Lunch/Snacks,validation,grow
+244279,Main Dish,test,test
+201702,Main Dish,grow,grow
+141574,Dessert,test,test
+406096,Dessert,grow,grow
+330169,Dessert,validation,grow
+463367,Lunch/Snacks,grow,grow
+241163,Lunch/Snacks,validation,grow
+234398,Main Dish,validation,grow
+468452,Lunch/Snacks,validation,prune
+493504,Beverage,grow,prune
+109522,Dessert,grow,grow
+476604,Lunch/Snacks,grow,prune
+54871,Lunch/Snacks,grow,grow
+507274,Dessert,grow,grow
+539849,Dessert,test,test
+349399,Dessert,validation,grow
+410002,Main Dish,prune,prune
+404034,Main Dish,grow,grow
+401747,Main Dish,grow,grow
+194060,Lunch/Snacks,grow,grow
+355995,Dessert,grow,prune
+516875,Beverage,grow,grow
+414416,Dessert,validation,grow
+497217,Main Dish,test,test
+177020,Lunch/Snacks,grow,grow
+184549,Dessert,grow,grow
+44062,Beverage,grow,prune
+367332,Dessert,grow,grow
+272046,Main Dish,grow,grow
+66132,Dessert,grow,prune
+516493,Beverage,prune,grow
+519955,Beverage,grow,grow
+143797,Dessert,grow,grow
+242062,Dessert,grow,grow
+162207,Dessert,prune,grow
+218338,Dessert,grow,prune
+474465,Beverage,grow,grow
+531520,Lunch/Snacks,validation,prune
+129025,Main Dish,test,test
+200080,Dessert,grow,grow
+82656,Dessert,test,test
+429912,Dessert,grow,grow
+120422,Lunch/Snacks,grow,grow
+85537,Main Dish,grow,prune
+105210,Beverage,grow,prune
+476210,Lunch/Snacks,validation,grow
+479345,Main Dish,validation,grow
+432064,Beverage,grow,grow
+275420,Main Dish,prune,grow
+510680,Main Dish,grow,grow
+9819,Beverage,validation,grow
+11868,Lunch/Snacks,test,test
+95603,Lunch/Snacks,grow,grow
+24612,Dessert,grow,prune
+123335,Main Dish,grow,grow
+358592,Beverage,grow,prune
+163202,Lunch/Snacks,grow,grow
+337145,Main Dish,grow,grow
+504522,Beverage,validation,prune
+107273,Beverage,test,test
+258850,Lunch/Snacks,validation,grow
+299645,Lunch/Snacks,grow,grow
+160994,Dessert,grow,grow
+143220,Beverage,prune,grow
+126694,Main Dish,test,test
+284485,Dessert,validation,prune
+82108,Dessert,grow,prune
+249507,Lunch/Snacks,grow,grow
+143981,Lunch/Snacks,grow,prune
+516097,Lunch/Snacks,grow,grow
+178430,Beverage,grow,grow
+372560,Dessert,prune,prune
+454759,Dessert,validation,grow
+348493,Beverage,grow,grow
+143101,Dessert,grow,grow
+244213,Beverage,grow,grow
+333102,Beverage,prune,prune
+322448,Dessert,grow,prune
+200697,Beverage,grow,grow
+330177,Dessert,validation,grow
+366049,Main Dish,grow,grow
+51121,Dessert,test,test
+280585,Main Dish,grow,grow
+381829,Beverage,test,test
+199973,Dessert,grow,grow
+128036,Dessert,validation,grow
+50625,Dessert,grow,grow
+502731,Main Dish,prune,prune
+322292,Lunch/Snacks,validation,grow
+151939,Lunch/Snacks,grow,grow
+321003,Beverage,grow,grow
+519753,Lunch/Snacks,validation,grow
+112159,Lunch/Snacks,prune,grow
+512779,Dessert,test,test
+357425,Main Dish,grow,grow
+39867,Beverage,prune,prune
+484518,Beverage,grow,grow
+403572,Dessert,prune,grow
+64970,Dessert,grow,grow
+253945,Lunch/Snacks,validation,grow
+324354,Dessert,prune,prune
+388781,Dessert,grow,grow
+153552,Main Dish,grow,grow
+330601,Dessert,validation,prune
+313701,Main Dish,grow,grow
+216317,Beverage,validation,grow
+194109,Beverage,validation,grow
+374007,Lunch/Snacks,prune,grow
+240131,Lunch/Snacks,grow,grow
+445543,Main Dish,grow,grow
+253139,Dessert,test,test
+91025,Dessert,grow,grow
+117189,Main Dish,grow,grow
+198907,Beverage,validation,grow
+132859,Lunch/Snacks,grow,grow
+350967,Dessert,prune,grow
+319863,Main Dish,grow,grow
+108710,Main Dish,grow,prune
+454874,Dessert,grow,grow
+115022,Beverage,grow,grow
+151643,Beverage,test,test
+423337,Beverage,grow,grow
+430164,Main Dish,prune,grow
+394544,Main Dish,test,test
+104754,Main Dish,test,test
+74986,Main Dish,prune,grow
+305605,Dessert,test,test
+406570,Main Dish,test,test
+159746,Lunch/Snacks,grow,grow
+45376,Beverage,grow,prune
+47967,Beverage,validation,prune
+386185,Lunch/Snacks,validation,grow
+44015,Lunch/Snacks,grow,grow
+39216,Beverage,grow,grow
+217109,Main Dish,grow,grow
+489766,Lunch/Snacks,test,test
+33881,Main Dish,validation,prune
+125784,Dessert,validation,prune
+163162,Main Dish,prune,grow
+48376,Dessert,grow,grow
+317115,Main Dish,validation,grow
+359304,Lunch/Snacks,test,test
+253600,Main Dish,test,test
+476077,Main Dish,grow,prune
+390396,Dessert,test,test
+34864,Main Dish,test,test
+502446,Beverage,validation,grow
+419784,Dessert,grow,grow
+324975,Main Dish,grow,grow
+303294,Beverage,grow,grow
+303685,Beverage,grow,grow
+23551,Main Dish,grow,grow
+481964,Beverage,grow,grow
+283311,Main Dish,validation,grow
+80326,Lunch/Snacks,grow,grow
+117681,Beverage,grow,grow
+309588,Beverage,test,test
+36015,Dessert,grow,grow
+382748,Lunch/Snacks,prune,grow
+239259,Lunch/Snacks,test,test
+487004,Beverage,grow,grow
+122835,Main Dish,grow,grow
+57553,Main Dish,grow,prune
+222799,Dessert,test,test
+77805,Main Dish,validation,grow
+311027,Dessert,grow,grow
+382204,Main Dish,test,test
+28817,Lunch/Snacks,prune,prune
+366593,Lunch/Snacks,test,test
+463080,Lunch/Snacks,prune,grow
+422720,Main Dish,grow,prune
+422702,Main Dish,validation,grow
+137944,Lunch/Snacks,test,test
+268518,Main Dish,grow,grow
+221911,Dessert,validation,grow
+383005,Main Dish,grow,grow
+197234,Beverage,validation,grow
+311705,Dessert,prune,grow
+171417,Lunch/Snacks,grow,grow
+494630,Dessert,grow,prune
+47657,Main Dish,grow,grow
+218686,Dessert,validation,grow
+14198,Dessert,test,test
+189503,Beverage,grow,grow
+168804,Main Dish,grow,grow
+72767,Main Dish,validation,grow
+219175,Dessert,test,test
+25453,Lunch/Snacks,test,test
+85882,Lunch/Snacks,prune,prune
+274255,Main Dish,grow,grow
+248038,Beverage,grow,grow
+240168,Lunch/Snacks,grow,grow
+148103,Lunch/Snacks,grow,grow
+496142,Dessert,grow,grow
+113776,Main Dish,prune,grow
+305427,Lunch/Snacks,grow,grow
+478937,Beverage,validation,grow
+119794,Beverage,grow,grow
+361431,Beverage,grow,grow
+301583,Main Dish,grow,grow
+404306,Beverage,validation,prune
+162939,Main Dish,prune,grow
+122156,Lunch/Snacks,grow,prune
+115603,Main Dish,grow,grow
+534028,Beverage,prune,prune
+465226,Lunch/Snacks,validation,grow
+144136,Main Dish,grow,prune
+236285,Lunch/Snacks,grow,grow
+507369,Beverage,test,test
+408133,Beverage,prune,prune
+230551,Lunch/Snacks,grow,grow
+6902,Dessert,validation,prune
+269125,Main Dish,test,test
+315672,Dessert,grow,grow
+509765,Main Dish,grow,prune
+392384,Main Dish,test,test
+511818,Dessert,prune,grow
+99459,Beverage,grow,prune
+11610,Main Dish,grow,grow
+49566,Beverage,test,test
+97171,Main Dish,grow,prune
+11439,Lunch/Snacks,grow,grow
+308194,Lunch/Snacks,grow,grow
+77367,Beverage,validation,grow
+25208,Beverage,grow,grow
+459074,Dessert,grow,grow
+454146,Main Dish,validation,grow
+154561,Main Dish,prune,grow
+264990,Dessert,test,test
+226909,Main Dish,grow,prune
+464430,Dessert,test,test
+35709,Beverage,grow,grow
+112215,Main Dish,grow,prune
+273124,Lunch/Snacks,grow,prune
+70644,Beverage,grow,grow
+279544,Main Dish,grow,grow
+276364,Main Dish,grow,grow
+529404,Beverage,grow,grow
+489734,Dessert,grow,grow
+276974,Main Dish,grow,grow
+462040,Dessert,validation,grow
+165168,Lunch/Snacks,grow,grow
+106435,Beverage,test,test
+514164,Lunch/Snacks,validation,grow
+107392,Beverage,prune,grow
+126450,Lunch/Snacks,test,test
+61968,Lunch/Snacks,test,test
+445863,Dessert,grow,grow
+174604,Beverage,grow,grow
+418851,Dessert,grow,prune
+308226,Main Dish,test,test
+311569,Dessert,grow,prune
+474219,Beverage,grow,prune
+185006,Main Dish,grow,grow
+521526,Dessert,test,test
+192153,Beverage,grow,grow
+436746,Beverage,grow,grow
+48440,Main Dish,prune,prune
+105136,Beverage,validation,grow
+105519,Beverage,grow,grow
+383487,Lunch/Snacks,test,test
+417644,Beverage,validation,prune
+161456,Lunch/Snacks,grow,grow
+157863,Dessert,grow,grow
+14470,Beverage,grow,grow
+119875,Lunch/Snacks,grow,grow
+136291,Main Dish,test,test
+74184,Main Dish,grow,grow
+412750,Main Dish,grow,grow
+272104,Main Dish,grow,grow
+315790,Lunch/Snacks,grow,grow
+407173,Main Dish,prune,grow
+499666,Lunch/Snacks,prune,grow
+294222,Beverage,grow,grow
+102383,Main Dish,grow,grow
+441257,Dessert,test,test
+106732,Main Dish,grow,grow
+342796,Beverage,test,test
+223057,Dessert,grow,grow
+75774,Beverage,test,test
+375000,Beverage,grow,grow
+140100,Dessert,test,test
+65443,Main Dish,grow,grow
+260973,Dessert,test,test
+242506,Main Dish,test,test
+174584,Main Dish,prune,prune
+377757,Main Dish,grow,grow
+394698,Lunch/Snacks,grow,grow
+90539,Lunch/Snacks,grow,grow
+476371,Main Dish,grow,prune
+46850,Lunch/Snacks,grow,grow
+115827,Main Dish,test,test
+376362,Beverage,grow,grow
+130627,Main Dish,grow,prune
+27639,Lunch/Snacks,prune,grow
+467694,Main Dish,prune,grow
+385882,Lunch/Snacks,grow,grow
+235038,Main Dish,grow,grow
+32214,Main Dish,test,test
+447723,Main Dish,test,test
+325368,Lunch/Snacks,test,test
+391922,Dessert,grow,prune
+157639,Main Dish,grow,grow
+71108,Lunch/Snacks,prune,grow
+276398,Main Dish,grow,grow
+338426,Main Dish,validation,grow
+63013,Beverage,validation,grow
+470305,Dessert,grow,grow
+377114,Lunch/Snacks,grow,grow
+13432,Lunch/Snacks,grow,grow
+127694,Dessert,grow,grow
+293312,Lunch/Snacks,test,test
+431884,Lunch/Snacks,grow,grow
+251235,Dessert,grow,grow
+393471,Dessert,test,test
+448283,Dessert,prune,grow
+112294,Lunch/Snacks,test,test
+452890,Lunch/Snacks,grow,grow
+70344,Lunch/Snacks,grow,grow
+167752,Lunch/Snacks,validation,grow
+185731,Main Dish,test,test
+49631,Lunch/Snacks,validation,grow
+286266,Lunch/Snacks,prune,grow
+12430,Lunch/Snacks,prune,grow
+80131,Main Dish,validation,grow
+340446,Main Dish,prune,grow
+409894,Lunch/Snacks,grow,grow
+478799,Main Dish,grow,grow
+153383,Main Dish,prune,prune
+245757,Main Dish,grow,grow
+96269,Main Dish,grow,grow
+483898,Dessert,test,test
+538791,Dessert,grow,grow
+311658,Lunch/Snacks,validation,grow
+162807,Main Dish,test,test
+142340,Dessert,test,test
+247890,Dessert,test,test
+261389,Dessert,grow,grow
+510267,Lunch/Snacks,grow,grow
+26983,Lunch/Snacks,grow,grow
+70598,Main Dish,grow,grow
+107220,Lunch/Snacks,grow,grow
+94050,Dessert,grow,prune
+98999,Lunch/Snacks,test,test
+19882,Dessert,grow,grow
+538471,Lunch/Snacks,validation,grow
+521398,Main Dish,prune,grow
+242980,Dessert,validation,prune
+148665,Main Dish,grow,grow
+499539,Lunch/Snacks,grow,grow
+459733,Beverage,grow,grow
+293160,Main Dish,test,test
+425212,Beverage,grow,grow
+279664,Lunch/Snacks,test,test
+473400,Dessert,prune,grow
+285468,Lunch/Snacks,grow,grow
+72520,Dessert,grow,grow
+227160,Dessert,validation,grow
+386747,Main Dish,grow,grow
+180416,Main Dish,grow,grow
+256679,Lunch/Snacks,test,test
+152197,Dessert,grow,grow
+206652,Main Dish,validation,grow
+246877,Lunch/Snacks,validation,grow
+517936,Beverage,grow,grow
+484872,Beverage,test,test
+310118,Dessert,grow,grow
+313773,Dessert,validation,grow
+82274,Beverage,test,test
+105594,Dessert,grow,prune
+406243,Main Dish,grow,grow
+274754,Lunch/Snacks,test,test
+284112,Lunch/Snacks,grow,grow
+516413,Main Dish,prune,prune
+370639,Dessert,grow,prune
+415230,Main Dish,test,test
+329653,Dessert,test,test
+329514,Main Dish,grow,prune
+64890,Dessert,validation,grow
+62820,Main Dish,grow,grow
+288958,Dessert,validation,prune
+432018,Dessert,prune,grow
+188653,Beverage,test,test
+51035,Dessert,grow,grow
+332673,Main Dish,prune,grow
+77244,Main Dish,test,test
+490076,Beverage,prune,prune
+377145,Dessert,grow,grow
+164251,Lunch/Snacks,grow,grow
+353718,Lunch/Snacks,prune,grow
+320896,Dessert,grow,grow
+352790,Dessert,grow,grow
+43018,Beverage,prune,grow
+122451,Beverage,prune,grow
+29355,Lunch/Snacks,test,test
+203325,Beverage,grow,grow
+248856,Lunch/Snacks,grow,grow
+175323,Beverage,grow,prune
+113170,Main Dish,validation,grow
+14037,Main Dish,grow,grow
+228606,Beverage,grow,grow
+482888,Beverage,validation,grow
+81161,Beverage,validation,grow
+244679,Main Dish,test,test
+341607,Beverage,test,test
+191552,Dessert,test,test
+81853,Main Dish,test,test
+275095,Lunch/Snacks,test,test
+522240,Lunch/Snacks,validation,grow
+198640,Lunch/Snacks,grow,prune
+363826,Dessert,grow,grow
+473027,Lunch/Snacks,grow,grow
+453342,Lunch/Snacks,test,test
+161544,Dessert,validation,grow
+308472,Main Dish,test,test
+154690,Beverage,grow,grow
+473881,Main Dish,grow,prune
+465381,Beverage,test,test
+125722,Lunch/Snacks,grow,grow
+222749,Lunch/Snacks,grow,prune
+64564,Beverage,validation,grow
+163368,Beverage,test,test
+53796,Beverage,test,test
+105821,Dessert,grow,grow
+492057,Beverage,grow,grow
+522224,Dessert,test,test
+415407,Lunch/Snacks,prune,grow
+236969,Dessert,validation,grow
+367206,Beverage,prune,prune
+20347,Main Dish,prune,grow
+522123,Dessert,prune,prune
+416013,Main Dish,grow,grow
+334409,Beverage,test,test
+21102,Main Dish,validation,grow
+225915,Lunch/Snacks,grow,prune
+13309,Lunch/Snacks,validation,grow
+209134,Main Dish,grow,prune
+283885,Lunch/Snacks,prune,grow
+340072,Beverage,test,test
+465351,Main Dish,grow,grow
+401275,Dessert,validation,grow
+438652,Main Dish,test,test
+393435,Beverage,grow,grow
+522978,Dessert,test,test
+249469,Beverage,validation,prune
+520460,Beverage,test,test
+449653,Main Dish,grow,grow
+214252,Dessert,grow,grow
+342640,Beverage,validation,grow
+234171,Dessert,grow,grow
+295324,Main Dish,grow,grow
+59964,Main Dish,grow,grow
+119517,Main Dish,grow,prune
+468837,Lunch/Snacks,grow,grow
+438309,Dessert,test,test
+219246,Lunch/Snacks,grow,prune
+364704,Lunch/Snacks,grow,grow
+83577,Lunch/Snacks,test,test
+368366,Lunch/Snacks,prune,grow
+265976,Main Dish,test,test
+41421,Main Dish,validation,grow
+235203,Lunch/Snacks,test,test
+210106,Beverage,prune,prune
+67965,Beverage,validation,grow
+479646,Dessert,validation,grow
+271343,Dessert,test,test
+283440,Lunch/Snacks,test,test
+477026,Lunch/Snacks,grow,prune
+176703,Main Dish,grow,grow
+463447,Lunch/Snacks,grow,grow
+357657,Beverage,grow,grow
+427843,Lunch/Snacks,grow,grow
+191275,Dessert,prune,grow
+332179,Dessert,validation,grow
+352349,Lunch/Snacks,grow,prune
+407801,Dessert,grow,grow
+238006,Beverage,validation,grow
+534270,Beverage,prune,grow
+268344,Beverage,grow,grow
+353690,Dessert,grow,grow
+123950,Beverage,grow,prune
+22345,Lunch/Snacks,grow,grow
+276867,Beverage,grow,prune
+99020,Dessert,grow,grow
+402634,Beverage,test,test
+449123,Dessert,prune,grow
+147092,Main Dish,validation,grow
+38480,Main Dish,validation,grow
+295294,Lunch/Snacks,grow,grow
+537101,Main Dish,grow,grow
+330188,Dessert,validation,grow
+484349,Lunch/Snacks,test,test
+383628,Main Dish,grow,grow
+398810,Main Dish,test,test
+62959,Dessert,validation,grow
+424331,Main Dish,test,test
+233467,Dessert,validation,grow
+61906,Dessert,test,test
+22497,Beverage,grow,grow
+413759,Main Dish,grow,grow
+163920,Dessert,validation,grow
+531381,Dessert,test,test
+317232,Lunch/Snacks,validation,prune
+354899,Main Dish,prune,grow
+164116,Dessert,validation,grow
+47047,Lunch/Snacks,grow,prune
+296731,Beverage,grow,grow
+273644,Main Dish,validation,prune
+255859,Dessert,test,test
+274526,Dessert,grow,grow
+494433,Beverage,test,test
+364122,Beverage,grow,grow
+523486,Lunch/Snacks,grow,grow
+416569,Beverage,grow,grow
+188476,Lunch/Snacks,grow,prune
+493320,Beverage,grow,grow
+360400,Dessert,prune,grow
+279958,Lunch/Snacks,grow,prune
+472685,Beverage,prune,grow
+232263,Dessert,validation,prune
+453258,Lunch/Snacks,validation,grow
+37803,Main Dish,prune,prune
+370843,Beverage,test,test
+146739,Dessert,validation,prune
+151311,Lunch/Snacks,test,test
+101824,Main Dish,grow,grow
+521008,Beverage,grow,grow
+33076,Main Dish,validation,grow
+57700,Dessert,test,test
+189402,Lunch/Snacks,grow,prune
+364752,Lunch/Snacks,validation,grow
+97724,Beverage,test,test
+345975,Lunch/Snacks,test,test
+172149,Beverage,validation,grow
+186165,Lunch/Snacks,test,test
+323964,Beverage,grow,prune
+14040,Beverage,prune,prune
+454838,Main Dish,validation,grow
+299841,Lunch/Snacks,test,test
+256538,Main Dish,grow,grow
+298576,Lunch/Snacks,prune,grow
+8914,Lunch/Snacks,prune,grow
+289706,Lunch/Snacks,test,test
+451009,Dessert,grow,grow
+80605,Lunch/Snacks,grow,grow
+176755,Lunch/Snacks,grow,grow

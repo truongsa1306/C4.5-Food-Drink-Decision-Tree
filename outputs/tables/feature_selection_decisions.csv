@@ -1,0 +1,16 @@
+feature,selected,reason
+Calories,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+FatContent,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+SaturatedFatContent,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+CholesterolContent,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+SodiumContent,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+CarbohydrateContent,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+FiberContent,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+SugarContent,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+ProteinContent,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+PrepMinutes,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+CookMinutes,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+RecipeServings,True,"Thuộc tính số đầu vào; định nghĩa cố định, không dựa nhãn test"
+TotalMinutes_candidate,False,"Tổng chính xác PrepMinutes + CookMinutes; ứng viên suy ra, giữ hai thời gian gốc để giải thích"
+RecipeCategory/Class,False,Nguồn tạo nhãn/nhãn; đưa vào X gây rò rỉ
+RecipeId/Name,False,"Chỉ dùng truy vết, không học quy tắc theo mã hoặc tên"

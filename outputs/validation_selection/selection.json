@@ -1,0 +1,44 @@
+{
+  "parameters": {
+    "max_depth": 4,
+    "min_samples_leaf": 2
+  },
+  "selection_metric": "validation macro-F1",
+  "tie_break": "fewer post-pruning nodes, then original grid order",
+  "seed": 42,
+  "selected_validation_macro_f1": 0.6897037581316092,
+  "selection_partitions": {
+    "grow": 960,
+    "prune": 240,
+    "validation": 400,
+    "test": 400,
+    "development": 1600
+  },
+  "sample_sha256": "4ae15f4f94bebfe69e8582ccdd4069417137beed390975737a6b6c572e9a72f2",
+  "algorithm": "C4.5 R8 tree induction + reduced-error pruning",
+  "test_usage": "Excluded from this search. Same historical holdout used in earlier project results; not a new independent test.",
+  "pruning_criterion": "number of errors, not macro-F1",
+  "selected_utc": "2026-12-10T06:27:43.750666+00:00",
+  "final_partitions": {
+    "grow": 1280,
+    "prune": 320,
+    "test": 400
+  },
+  "pruning_stats": {
+    "before": {
+      "nodes": 25,
+      "leaves": 13,
+      "depth": 4
+    },
+    "after": {
+      "nodes": 21,
+      "leaves": 11,
+      "depth": 4
+    },
+    "pruning_rows": 320,
+    "errors_before": 106,
+    "errors_after": 105,
+    "criterion": "validation error count; ties prefer smaller tree"
+  },
+  "completed_utc": "2026-12-10T06:27:44.103072+00:00"
+}

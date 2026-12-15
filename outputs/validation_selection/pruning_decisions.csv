@@ -1,0 +1,13 @@
+node,errors_before,errors_if_cut,accepted
+N0.0.0.1,106,107,False
+N0.0.0,106,107,False
+N0.0.1.0,106,119,False
+N0.0.1,106,118,False
+N0.0,106,157,False
+N0.1.0.0,106,107,False
+N0.1.0.1,106,108,False
+N0.1.0,106,120,False
+N0.1.1.1,106,106,True
+N0.1.1,106,105,True
+N0.1,105,126,False
+N0,105,240,False

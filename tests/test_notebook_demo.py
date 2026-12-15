@@ -20,9 +20,9 @@ class NotebookDemoTests(unittest.TestCase):
         cls.context = cls.ns["load_demo_context"](ROOT)
 
     def test_real_cases_match_saved_predictions_and_expected_behavior(self):
-        saved = pd.read_csv(ROOT / "outputs/tables/heldout_predictions.csv").set_index("RecipeId")
+        saved = pd.read_csv(self.context["prediction_file"]).set_index("RecipeId")
         holdout = self.context["holdout"]
-        for key, column in [("unpruned", "C4.5-like (gain ratio)"), ("pruned", "C4.5-like + reduced-error pruning")]:
+        for key, column in self.context["prediction_columns"].items():
             tree = self.context["models"][key]
             predicted = tree.predict(holdout[self.ns["FEATURES"]]).tolist()
             self.assertEqual(predicted, saved.loc[holdout.RecipeId, "pred::" + column].tolist())

@@ -1,19 +1,23 @@
-step,stage_name,RecipeId,Name,RecipeCategory,PrepTime,CookTime,Calories,FatContent,SaturatedFatContent,CholesterolContent,SodiumContent,CarbohydrateContent,FiberContent,SugarContent,ProteinContent,RecipeServings,Class,PrepMinutes,CookMinutes
-1,Source audit — raw rows,38,Low-Fat Berry Blue Frozen Dessert,Frozen Desserts,PT45M,PT24H,170.9,2.5,1.3,8.0,29.8,37.1,3.6,30.2,3.2,4.0,,,
-1,Source audit — raw rows,39,Biryani,Chicken Breast,PT4H,PT25M,1110.7,58.8,16.6,372.8,368.4,84.4,9.0,20.4,63.4,6.0,,,
-1,Source audit — raw rows,40,Best Lemonade,Beverages,PT30M,PT5M,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,,,
-2,Target cohort — four categories and mapped labels,40,Best Lemonade,Beverages,PT30M,PT5M,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,Beverage,,
-2,Target cohort — four categories and mapped labels,47,Butter Pecan Cookies,Dessert,PT55M,PT9M,69.0,5.6,1.4,6.3,15.0,4.5,0.6,1.6,0.8,,Dessert,,
-2,Target cohort — four categories and mapped labels,50,Biscotti Di Prato,Dessert,PT20M,PT50M,89.4,2.6,0.3,16.6,23.5,14.5,0.8,7.3,2.3,,Dessert,,
-3,Recipe ID deduplication,40,Best Lemonade,Beverages,PT30M,PT5M,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,Beverage,,
-3,Recipe ID deduplication,47,Butter Pecan Cookies,Dessert,PT55M,PT9M,69.0,5.6,1.4,6.3,15.0,4.5,0.6,1.6,0.8,,Dessert,,
-3,Recipe ID deduplication,50,Biscotti Di Prato,Dessert,PT20M,PT50M,89.4,2.6,0.3,16.6,23.5,14.5,0.8,7.3,2.3,,Dessert,,
-4,"Type conversion — durations in minutes, numeric features",40,Best Lemonade,Beverages,PT30M,PT5M,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,Beverage,30.0,5.0
-4,"Type conversion — durations in minutes, numeric features",47,Butter Pecan Cookies,Dessert,PT55M,PT9M,69.0,5.6,1.4,6.3,15.0,4.5,0.6,1.6,0.8,,Dessert,55.0,9.0
-4,"Type conversion — durations in minutes, numeric features",50,Biscotti Di Prato,Dessert,PT20M,PT50M,89.4,2.6,0.3,16.6,23.5,14.5,0.8,7.3,2.3,,Dessert,20.0,50.0
-5,Required-field quality filter — eligible rows,40,Best Lemonade,Beverages,PT30M,PT5M,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,Beverage,30.0,5.0
-5,Required-field quality filter — eligible rows,51,Chai Tea,Beverages,PT15M,PT25M,69.2,3.8,2.1,12.8,53.2,6.0,0.7,0.0,3.5,4.0,Beverage,15.0,25.0
-5,Required-field quality filter — eligible rows,54,Carrot Cake,Dessert,PT45M,PT50M,522.6,27.1,4.9,69.8,534.8,67.0,1.6,47.9,5.0,12.0,Dessert,45.0,50.0
-6,Balanced modeling sample,467240,Pork and Poblano Tamale Pie,One Dish Meal,,,644.0,30.6,13.8,163.0,940.2,55.5,5.4,13.4,39.0,6.0,Main Dish,0.0,40.0
-6,Balanced modeling sample,153963,Coffee Royal,Beverages,,,99.9,0.0,0.0,0.0,0.3,4.2,0.0,4.2,0.0,1.0,Beverage,5.0,5.0
-6,Balanced modeling sample,169103,"Easy Taco Light , Low Fat!",Lunch/Snacks,,,339.0,19.8,7.7,86.4,230.7,7.2,2.7,3.1,33.0,4.0,Lunch/Snacks,10.0,10.0
+step,stage_name,phase,RecipeId,Name,CookTime,PrepTime,RecipeCategory,Calories,FatContent,SaturatedFatContent,CholesterolContent,SodiumContent,CarbohydrateContent,FiberContent,SugarContent,ProteinContent,RecipeServings,Class,PrepMinutes,CookMinutes,TotalMinutes_candidate,Partition
+1,Cleaning,after,40,Best Lemonade,PT5M,PT30M,Beverages,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,,,,,
+1,Cleaning,after,51,Chai Tea,PT25M,PT15M,Beverages,69.2,3.8,2.1,12.8,53.2,6.0,0.7,0.0,3.5,4.0,,,,,
+1,Cleaning,after,54,Carrot Cake,PT50M,PT45M,Dessert,522.6,27.1,4.9,69.8,534.8,67.0,1.6,47.9,5.0,12.0,,,,,
+1,Cleaning,after,153963,Coffee Royal,PT5M,PT5M,Beverages,99.9,0.0,0.0,0.0,0.3,4.2,0.0,4.2,0.0,1.0,,,,,
+2,Integration,after,40,Best Lemonade,PT5M,PT30M,Beverages,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,Beverage,,,,
+2,Integration,after,51,Chai Tea,PT25M,PT15M,Beverages,69.2,3.8,2.1,12.8,53.2,6.0,0.7,0.0,3.5,4.0,Beverage,,,,
+2,Integration,after,54,Carrot Cake,PT50M,PT45M,Dessert,522.6,27.1,4.9,69.8,534.8,67.0,1.6,47.9,5.0,12.0,Dessert,,,,
+2,Integration,after,153963,Coffee Royal,PT5M,PT5M,Beverages,99.9,0.0,0.0,0.0,0.3,4.2,0.0,4.2,0.0,1.0,Beverage,,,,
+3,Transformation,after,40,Best Lemonade,PT5M,PT30M,Beverages,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,Beverage,30.0,5.0,,
+3,Transformation,after,51,Chai Tea,PT25M,PT15M,Beverages,69.2,3.8,2.1,12.8,53.2,6.0,0.7,0.0,3.5,4.0,Beverage,15.0,25.0,,
+3,Transformation,after,54,Carrot Cake,PT50M,PT45M,Dessert,522.6,27.1,4.9,69.8,534.8,67.0,1.6,47.9,5.0,12.0,Dessert,45.0,50.0,,
+3,Transformation,after,153963,Coffee Royal,PT5M,PT5M,Beverages,99.9,0.0,0.0,0.0,0.3,4.2,0.0,4.2,0.0,1.0,Beverage,5.0,5.0,,
+4,Feature engineering & selection,after,40,Best Lemonade,PT5M,PT30M,Beverages,311.1,0.2,0.0,0.0,1.8,81.5,0.4,77.2,0.3,4.0,Beverage,30.0,5.0,35.0,
+4,Feature engineering & selection,after,51,Chai Tea,PT25M,PT15M,Beverages,69.2,3.8,2.1,12.8,53.2,6.0,0.7,0.0,3.5,4.0,Beverage,15.0,25.0,40.0,
+4,Feature engineering & selection,after,54,Carrot Cake,PT50M,PT45M,Dessert,522.6,27.1,4.9,69.8,534.8,67.0,1.6,47.9,5.0,12.0,Dessert,45.0,50.0,95.0,
+4,Feature engineering & selection,after,153963,Coffee Royal,PT5M,PT5M,Beverages,99.9,0.0,0.0,0.0,0.3,4.2,0.0,4.2,0.0,1.0,Beverage,5.0,5.0,10.0,
+5,Reduction,after,467240,Pork and Poblano Tamale Pie,,,One Dish Meal,644.0,30.6,13.8,163.0,940.2,55.5,5.4,13.4,39.0,6.0,Main Dish,0.0,40.0,,
+5,Reduction,after,153963,Coffee Royal,,,Beverages,99.9,0.0,0.0,0.0,0.3,4.2,0.0,4.2,0.0,1.0,Beverage,5.0,5.0,,
+5,Reduction,after,169103,"Easy Taco Light , Low Fat!",,,Lunch/Snacks,339.0,19.8,7.7,86.4,230.7,7.2,2.7,3.1,33.0,4.0,Lunch/Snacks,10.0,10.0,,
+6,Splitting,after,467240,Pork and Poblano Tamale Pie,,,One Dish Meal,644.0,30.6,13.8,163.0,940.2,55.5,5.4,13.4,39.0,6.0,Main Dish,0.0,40.0,,development
+6,Splitting,after,153963,Coffee Royal,,,Beverages,99.9,0.0,0.0,0.0,0.3,4.2,0.0,4.2,0.0,1.0,Beverage,5.0,5.0,,test
+6,Splitting,after,169103,"Easy Taco Light , Low Fat!",,,Lunch/Snacks,339.0,19.8,7.7,86.4,230.7,7.2,2.7,3.1,33.0,4.0,Lunch/Snacks,10.0,10.0,,development

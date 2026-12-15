@@ -1,9 +1,9 @@
 column,missing_count,missing_percent
 RecipeId,0,0.0
 Name,0,0.0
-CookTime,82545,15.798
+CookTime,82545,15.797572136408958
 PrepTime,0,0.0
-RecipeCategory,751,0.144
+RecipeCategory,751,0.14372738111870045
 Calories,0,0.0
 FatContent,0,0.0
 SaturatedFatContent,0,0.0
@@ -13,4 +13,4 @@ CarbohydrateContent,0,0.0
 FiberContent,0,0.0
 SugarContent,0,0.0
 ProteinContent,0,0.0
-RecipeServings,182911,35.006
+RecipeServings,182911,35.00575100905808

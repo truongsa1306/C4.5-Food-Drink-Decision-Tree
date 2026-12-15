@@ -512,6 +512,9 @@ def build_notebooks(root: str | Path) -> list[Path]:
 
     paths = []
     for filename, definitions in specs:
+        if filename in {"00_Full_Project_Demo.ipynb", "02_C45_Formula_And_Tree.ipynb",
+                        "03_Cross_Validation_And_Comparison.ipynb", "04_C45_Live_Demo.ipynb"}:
+            definitions = [("markdown", "**Cập nhật:** [Notebook 00](00_Full_Project_Demo.ipynb) có toàn bộ code hiện tại; [notebook 06](06_Pruning_Methods_Study.ipynb) so sánh REP, PEP, EBP, CCP, MEP với cây chưa hậu cắt tỉa và tiền cắt tỉa. Các bảng/cây C4.5-like dưới đây thuộc thí nghiệm trước. Giao diện ở cuối 00/04 tự nạp mô hình được chọn trong nghiên cứu mới; mở bằng HTML/trình duyệt."), *definitions]
         if filename in {"00_Full_Project_Demo.ipynb", "04_C45_Live_Demo.ipynb"}:
             definitions = [*definitions, *interactive_demo_cells()]
         base = Path(filename).stem.replace("_", "-").lower()
@@ -528,6 +531,13 @@ def build_notebooks(root: str | Path) -> list[Path]:
         path = notebooks / filename
         path.write_text(json.dumps(notebook, ensure_ascii=False, indent=2), encoding="utf-8")
         paths.append(path)
+    from make_validation_notebook import build_validation_notebook
+    paths.append(build_validation_notebook(root))
+    from make_current_notebooks import build_current_notebooks
+    current = build_current_notebooks(root)
+    replacements = {path.name: path for path in current}
+    paths = [replacements.pop(path.name, path) for path in paths]
+    paths.extend(replacements.values())
     return paths
 
 

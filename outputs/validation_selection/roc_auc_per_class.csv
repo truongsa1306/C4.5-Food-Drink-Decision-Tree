@@ -1,0 +1,13 @@
+model,class,roc_auc_ovr,support
+selected_unpruned,Beverage,0.8723333333333334,100
+selected_unpruned,Dessert,0.9013666666666666,100
+selected_unpruned,Lunch/Snacks,0.7669666666666668,100
+selected_unpruned,Main Dish,0.8605666666666666,100
+selected_pruned,Beverage,0.8930499999999999,100
+selected_pruned,Dessert,0.9072333333333333,100
+selected_pruned,Lunch/Snacks,0.7652166666666667,100
+selected_pruned,Main Dish,0.8595666666666667,100
+fixed_6_5_pruned,Beverage,0.8986833333333333,100
+fixed_6_5_pruned,Dessert,0.9321166666666667,100
+fixed_6_5_pruned,Lunch/Snacks,0.7962499999999999,100
+fixed_6_5_pruned,Main Dish,0.8580333333333334,100
