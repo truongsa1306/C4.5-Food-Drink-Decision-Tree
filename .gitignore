@@ -7,6 +7,7 @@ __pycache__/
 # Local reports, presentation scripts, and review intermediates
 /report/
 /tmp/
+/outputs/notebook_review/
 *.doc
 *.docx
 *.pdf

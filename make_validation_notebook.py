@@ -14,6 +14,11 @@ def build_validation_notebook(root):
             cells.append(nbformat.v4.new_markdown_cell(source.strip()))
         else:
             cells.append(nbformat.v4.new_code_cell(source.strip()))
+    from make_current_notebooks import implementation_cells
+    at = next(i for i, cell in enumerate(cells) if cell.source.startswith("def explain_actual_metrics"))
+    cells[at:at] = implementation_cells(root / "src" / "visualization.py", names={
+        "COLORS", "_text", "_write", "confusion_matrix_svg", "roc_curve_svg", "tree_svg",
+    })
     notebook = nbformat.v4.new_notebook(cells=cells)
     notebook.metadata.kernelspec = {"display_name": "Python (C4.5 Food)", "language": "python", "name": "python3"}
     path = root / "notebooks/05_C45_Validation_Selection.ipynb"

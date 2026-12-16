@@ -42,7 +42,8 @@ class BrowserDemoAPITests(unittest.TestCase):
 
     def test_browser_cases_predictions_errors_and_save(self):
         context = self.request("/api/context")
-        for model in ["unpruned", "pruned"]:
+        self.assertEqual(len(context["models"]), 7)
+        for model in context["models"]:
             for key, status in [("correct_Beverage", "correct"), ("incorrect", "incorrect"), ("blank", "validation_error")]:
                 case = context["cases"][model][key]
                 data = self.request("/api/predict", {"model": model, "case": key, "raw": case["raw"],
@@ -50,8 +51,8 @@ class BrowserDemoAPITests(unittest.TestCase):
                 self.assertEqual(data["record"]["result"]["status"], status)
                 self.assertEqual(data["record"]["recipe_id"], case["recipe_id"])
         saved = self.request("/api/save", {})
-        self.assertEqual(saved["count"], 6)
-        self.assertEqual(len(json.loads(Path(saved["json"]).read_text(encoding="utf-8"))), 6)
+        self.assertEqual(saved["count"], 21)
+        self.assertEqual(len(json.loads(Path(saved["json"]).read_text(encoding="utf-8"))), 21)
         self.assertTrue(Path(saved["csv"]).is_file())
 
     def test_notebooks_have_no_unsupported_widget_view_outputs(self):

@@ -141,7 +141,7 @@ def explain_actual_metrics(output):
     correct, total = int(np.trace(matrix.to_numpy())), int(matrix.to_numpy().sum())
     print(f"Accuracy = {correct}/{total} = {correct/total:.4%}")
     print("Macro-F1 = (" + " + ".join(f"{v:.6f}" for v in counts.f1) + f")/4 = {counts.f1.mean():.4%}")
-    display(SVG(filename=str(output / "figures/confusion_selected_pruned.svg")))
+    display(SVG(data=confusion_matrix_svg(matrix, path=None, title="C4.5 R8 + REP")))
 
 # %% metrics-call
 explain_actual_metrics(OUT)
@@ -157,11 +157,12 @@ explain_actual_metrics(OUT)
 display(results["test_metrics"].round(6))
 print("Quyết định cắt tỉa:", results["decision"]["pruning_stats"])
 display(pd.read_csv(OUT / "pruning_decisions.csv"))
-display(SVG(filename=str(OUT / "figures/roc_selected.svg")))
 auc_table = pd.read_csv(OUT / "roc_thresholds_and_areas.csv")
+auc_per_class = pd.read_csv(OUT / "roc_auc_per_class.csv")
+display(SVG(data=roc_curve_svg(auc_table, auc_per_class, path=None, selected_model="selected_pruned")))
 display(auc_table.loc[(auc_table.model == "selected_pruned") & (auc_table["class"] == "Beverage")])
 print("AUC = tổng strip_area; strip_area = (FPR hiện tại - FPR trước) * (TPR hiện tại + TPR trước)/2.")
-display(SVG(filename=str(OUT / "figures/tree_selected.svg")))
+display(SVG(data=tree_svg(results["models"]["selected_pruned"], path=None, title="C4.5 R8 + REP")))
 
 # %% [markdown]
 # ## 6. Nói rõ ví dụ B — chỉ giải thích, chưa đổi thuật toán cắt

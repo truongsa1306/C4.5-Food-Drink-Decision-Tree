@@ -18,7 +18,7 @@
   "algorithm": "C4.5 R8 tree induction + reduced-error pruning",
   "test_usage": "Excluded from this search. Same historical holdout used in earlier project results; not a new independent test.",
   "pruning_criterion": "number of errors, not macro-F1",
-  "selected_utc": "2026-12-10T06:27:43.750666+00:00",
+  "selected_utc": "2026-12-15T17:21:45.868392+00:00",
   "final_partitions": {
     "grow": 1280,
     "prune": 320,
@@ -40,5 +40,5 @@
     "errors_after": 105,
     "criterion": "validation error count; ties prefer smaller tree"
   },
-  "completed_utc": "2026-12-10T06:27:44.103072+00:00"
+  "completed_utc": "2026-12-15T17:21:47.392065+00:00"
 }

@@ -16,17 +16,20 @@ def _text(x, y, value, size=13, fill="#24313a", anchor="start", weight="normal")
             f'font-size="{size}" fill="{fill}" text-anchor="{anchor}" font-weight="{weight}">{escape(str(value))}</text>')
 
 
-def _write(path: Path, width: int, height: int, body: str, title: str):
-    path.parent.mkdir(parents=True, exist_ok=True)
+def _write(path: str | Path | None, width: int, height: int, body: str, title: str):
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">'
            f'<title>{escape(title)}</title><rect width="100%" height="100%" fill="#ffffff"/>'
            f'{body}</svg>')
+    if path is None:
+        return svg
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(svg, encoding="utf-8")
     return path
 
 
 def class_distribution_svg(source_counts: pd.DataFrame, eligible_counts: pd.DataFrame,
-                           sampled_counts: pd.DataFrame, path: str | Path):
+                           sampled_counts: pd.DataFrame, path: str | Path | None):
     labels = source_counts["Class"].tolist()
     maps = [
         dict(zip(source_counts["Class"], source_counts["source_category_rows"])),
@@ -50,10 +53,10 @@ def class_distribution_svg(source_counts: pd.DataFrame, eligible_counts: pd.Data
             body.append(f'<rect x="{bar_x}" y="{y}" width="{w}" height="12" rx="3" fill="{color}"/>')
             body.append(_text(bar_x + w + 8, y + 11, f"{value:,}", 11))
     body.append(_text(40, 356, "Counts are measured from the downloaded CSV; the final sample is capped per class.", 11, fill="#59656c"))
-    return _write(Path(path), width, height, "".join(body), "Food.com class counts through preprocessing")
+    return _write(path, width, height, "".join(body), "Food.com class counts through preprocessing")
 
 
-def model_comparison_svg(cv_summary: pd.DataFrame, test_metrics: pd.DataFrame, path: str | Path):
+def model_comparison_svg(cv_summary: pd.DataFrame, test_metrics: pd.DataFrame, path: str | Path | None):
     width = 1180
     row_h = 61
     height = 100 + row_h * len(cv_summary) + 35
@@ -79,10 +82,10 @@ def model_comparison_svg(cv_summary: pd.DataFrame, test_metrics: pd.DataFrame, p
     body.append(_text(left+20, legend_y, "5-fold CV mean ± SD", 11))
     body.append(f'<rect x="{left+190}" y="{legend_y-12}" width="13" height="13" fill="{COLORS[1]}"/>')
     body.append(_text(left+210, legend_y, "Holdout test", 11))
-    return _write(Path(path), width, height, "".join(body), "C4.5 Food model comparison")
+    return _write(path, width, height, "".join(body), "C4.5 Food model comparison")
 
 
-def roc_auc_comparison_svg(cv_summary: pd.DataFrame, test_metrics: pd.DataFrame, path: str | Path):
+def roc_auc_comparison_svg(cv_summary: pd.DataFrame, test_metrics: pd.DataFrame, path: str | Path | None):
     """Compare measured macro one-vs-rest ROC-AUC across CV and holdout."""
     merged = cv_summary[["model", "macro_roc_auc_ovr_mean", "macro_roc_auc_ovr_std"]].merge(
         test_metrics[["model", "macro_roc_auc_ovr"]], on="model", how="inner"
@@ -107,10 +110,10 @@ def roc_auc_comparison_svg(cv_summary: pd.DataFrame, test_metrics: pd.DataFrame,
     body.append(_text(left+20, height+2, "Development CV mean ± SD", 11))
     body.append(f'<rect x="{left+205}" y="{height-9}" width="13" height="13" fill="{COLORS[1]}"/>')
     body.append(_text(left+225, height+2, "Final holdout", 11))
-    return _write(Path(path), width, height+10, "".join(body), "Macro ROC-AUC comparison")
+    return _write(path, width, height+10, "".join(body), "Macro ROC-AUC comparison")
 
 
-def roc_curve_svg(curves: pd.DataFrame, per_class: pd.DataFrame, path: str | Path,
+def roc_curve_svg(curves: pd.DataFrame, per_class: pd.DataFrame, path: str | Path | None,
                   selected_model: str = "C4.5-like (gain ratio)"):
     """Draw one-vs-rest ROC curves from held-out scores for a selected model."""
     data = curves.loc[curves["model"].eq(selected_model)]
@@ -143,10 +146,10 @@ def roc_curve_svg(curves: pd.DataFrame, per_class: pd.DataFrame, path: str | Pat
     body.append(f'<text x="25" y="{top+plot_h/2}" transform="rotate(-90 25 {top+plot_h/2})" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#24313a" text-anchor="middle">True Positive Rate (TPR)</text>')
     body.append(_text(570, 345, f"Macro AUC = {float(aucs['roc_auc_ovr'].mean()):.3f}", 14, weight="bold"))
     body.append(_text(570, 375, "Đường chéo: mức phân biệt ngẫu nhiên", 11, fill="#59656c"))
-    return _write(Path(path), width, height, "".join(body), "C4.5-like holdout ROC curve")
+    return _write(path, width, height, "".join(body), "C4.5-like holdout ROC curve")
 
 
-def confusion_matrix_svg(matrix: pd.DataFrame, path: str | Path, title: str):
+def confusion_matrix_svg(matrix: pd.DataFrame, path: str | Path | None, title: str):
     labels = list(matrix.index)
     cell = 105
     left, top = 165, 100
@@ -169,10 +172,10 @@ def confusion_matrix_svg(matrix: pd.DataFrame, path: str | Path, title: str):
             body.append(f'<rect x="{x}" y="{y}" width="{cell-2}" height="{cell-2}" fill="{fill}" stroke="#ffffff"/>')
             body.append(_text(x + cell/2, y + cell/2 + 5, value, 17, fill="#17232b", anchor="middle", weight="bold"))
     body.append(_text(left, height-12, "Rows are actual labels; columns are predicted labels.", 11, fill="#59656c"))
-    return _write(Path(path), width, height, "".join(body), title)
+    return _write(path, width, height, "".join(body), title)
 
 
-def cv_folds_svg(fold_scores: pd.DataFrame, path: str | Path):
+def cv_folds_svg(fold_scores: pd.DataFrame, path: str | Path | None):
     models = list(fold_scores["model"].drop_duplicates())
     width, height, left, top, plot_w, plot_h = 1150, 470, 70, 78, 680, 300
     body = [_text(32, 35, "Macro F1 across the five development folds", 21, weight="bold")]
@@ -201,10 +204,10 @@ def cv_folds_svg(fold_scores: pd.DataFrame, path: str | Path):
         body.append(f'<line x1="790" y1="{legend_y}" x2="820" y2="{legend_y}" stroke="{color}" stroke-width="3"/>')
         body.append(_text(828, legend_y+4, model, 11))
     body.append(_text(left+plot_w/2, height-8, "Fold", 11, anchor="middle"))
-    return _write(Path(path), width, height, "".join(body), "Cross-validation fold scores")
+    return _write(path, width, height, "".join(body), "Cross-validation fold scores")
 
 
-def feature_importance_svg(importance: pd.DataFrame, path: str | Path):
+def feature_importance_svg(importance: pd.DataFrame, path: str | Path | None):
     preferred = ["C4.5-like (gain ratio)", "Random forest (10 custom CART trees)"]
     data = importance[importance["model"].isin(preferred)].copy()
     if data.empty:
@@ -224,10 +227,10 @@ def feature_importance_svg(importance: pd.DataFrame, path: str | Path):
         body.append(f'<rect x="{x}" y="{y}" width="{barw:.1f}" height="16" rx="3" fill="{color}"/>')
         body.append(_text(x+barw+6, y+12, f"{value:.3f}", 10))
         body.append(_text(830, y+12, model, 10, fill="#59656c"))
-    return _write(Path(path), width, height, "".join(body), "Feature importance comparison")
+    return _write(path, width, height, "".join(body), "Feature importance comparison")
 
 
-def tree_svg(model, path: str | Path, title: str = "Learned C4.5-like tree"):
+def tree_svg(model, path: str | Path | None, title: str = "Learned C4.5-like tree"):
     if not hasattr(model, "root") or model.root is None:
         return None
     # Lay out leaves left-to-right and center each parent over its child roots.
@@ -276,4 +279,4 @@ def tree_svg(model, path: str | Path, title: str = "Learned C4.5-like tree"):
         if not node.is_leaf:
             extra += f"; GR={node.gain_ratio:.3f}"
         body.append(_text(x, y+14, extra, 9, anchor="middle", fill="#59656c"))
-    return _write(Path(path), width, height, "".join(body), title)
+    return _write(path, width, height, "".join(body), title)

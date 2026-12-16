@@ -52,11 +52,21 @@ def load_demo_context(root):
     study_meta = json.loads((study / "decision.json").read_text(encoding="utf-8")) if (study / "decision.json").is_file() else {}
     if "completed_utc" in study_meta:
         method = study_meta["selected_method"]
-        DEMO_MODELS = {"unpruned": ("C4.5 R8 — chưa hậu cắt tỉa", "unpruned.pkl"),
-                       "pruned": (f"C4.5 R8 + {method} — chọn bằng validation", method.lower().replace("-", "_")+".pkl")}
         model_dir = study / "models"
         prediction_file = study / "heldout_predictions.csv"
-        prediction_columns = {"unpruned": "Unpruned", "pruned": method}
+        # Keep the original identifiers for saved form history, including when Unpruned wins.
+        prediction_columns = {"unpruned": "Unpruned"}
+        if method != "Unpruned":
+            prediction_columns["pruned"] = method
+        for name in study_meta["method_scope"]:
+            if name not in prediction_columns.values():
+                prediction_columns[name.lower().replace("-", "_")] = name
+        DEMO_MODELS = {}
+        for key, name in prediction_columns.items():
+            title = "C4.5 R8 — chưa hậu cắt tỉa" if name == "Unpruned" else f"C4.5 R8 + {name}"
+            if name == method:
+                title += " — chọn bằng validation"
+            DEMO_MODELS[key] = (title, name.lower().replace("-", "_") + ".pkl")
     elif (current / "selection.json").is_file() and "completed_utc" in json.loads((current / "selection.json").read_text(encoding="utf-8")):
         DEMO_MODELS = {
             "unpruned": ("C4.5 R8 — cấu hình đã chọn, chưa cắt", "selected_unpruned.pkl"),
@@ -212,12 +222,14 @@ def save_demo_history(records, folder):
 
 # %% [markdown]
 # ### Gọi hàm và xem các ca đã chạy thật
-# Bảng dưới chạy cả hai cây. “Đúng hành vi mong đợi” nghĩa là chương trình xử lý đúng loại ca;
+# Bảng dưới thử từng cây đã nạp. “Đúng hành vi mong đợi” nghĩa là chương trình xử lý đúng loại ca.
 # một ca có trạng thái **Dự đoán sai** vẫn là lỗi phân loại của mô hình và được giữ nguyên để thảo luận.
 
 # %% run-cases
 demo_case_results = run_demo_examples(demo_context)
-display(demo_case_results)
+display(demo_case_results.groupby("Mô hình", sort=False)["Đúng hành vi mong đợi"].agg(["size", "sum"])
+        .rename(columns={"size": "Ca đã thử", "sum": "Đúng hành vi mong đợi"}))
+display(demo_case_results.loc[demo_case_results["Mô hình"].eq(DEMO_MODELS.get("pruned", DEMO_MODELS["unpruned"])[0])])
 (ROOT / "outputs/demo").mkdir(parents=True, exist_ok=True)
 demo_case_results.to_csv(ROOT / "outputs/demo/example_case_results.csv", index=False, encoding="utf-8-sig")
 print(f"Đã chạy {len(demo_case_results)} ca; {int(demo_case_results['Đúng hành vi mong đợi'].sum())} ca đúng hành vi mong đợi.")

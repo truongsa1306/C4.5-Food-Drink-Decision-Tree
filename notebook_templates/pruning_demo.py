@@ -10,6 +10,7 @@
 # %% setup
 from pathlib import Path
 import sys,json,pickle,hashlib,os
+from io import BytesIO
 import numpy as np
 import pandas as pd
 from IPython.display import display,Image,SVG
@@ -18,8 +19,17 @@ while not (ROOT/'run.py').is_file() and ROOT!=ROOT.parent: ROOT=ROOT.parent
 sys.path.insert(0,str(ROOT))
 from src.pruning_study import run_pruning_study,fit_families,score_model,METHOD_DESCRIPTIONS
 from src.data import FEATURES,CLASS_ORDER
-from src.study_plots import build_study_plots
+from src.study_plots import plot_cv_comparison, plot_holdout_and_size, plot_selected_confusion, plot_selected_roc, plot_paired_uncertainty
+from matplotlib import pyplot as plt
 OUT=ROOT/'outputs/pruning_study'
+
+def show_plot(fig):
+    # Matplotlib viết hình của lần gọi hiện tại vào bộ nhớ để Jupyter hiển thị.
+    with BytesIO() as buffer:
+        fig.tight_layout()
+        fig.savefig(buffer, format='png', dpi=140, bbox_inches='tight', facecolor='white')
+        display(Image(data=buffer.getvalue()))
+    plt.close(fig)
 
 # %% research-function
 def research(retrain=False):
@@ -28,7 +38,6 @@ def research(retrain=False):
         study_seed=int(os.environ.get('C45_SEED','42'))
         run_pruning_study(ROOT, repeats=(study_seed,study_seed+95),
                           folds=int(os.environ.get('C45_FOLDS','5')),seed=study_seed)
-        build_study_plots(ROOT)
     decision=json.loads((OUT/'decision.json').read_text(encoding='utf-8'))
     if 'completed_utc' not in decision:
         raise RuntimeError('Lần chạy chưa hoàn tất; chạy research(retrain=True).')
@@ -64,15 +73,16 @@ display(pd.read_csv(OUT/'inner_tuning_scores.csv').query("phase=='final_developm
 # %% [markdown]
 # ## 2 Kết quả so sánh thật và phương pháp được chọn
 # Accuracy, macro-Precision, macro-Recall, macro-F1 và macro ROC-AUC OvR đều được lưu.
+# Mỗi ô vẽ biểu đồ trực tiếp từ các bảng kết quả của lần chạy.
 # SD trong biểu đồ là độ phân tán mô tả, không phải khoảng tin cậy độc lập của 10 fold.
 
 # %% comparison-call
 cv=pd.read_csv(OUT/'cv_summary.csv')
 test=pd.read_csv(OUT/'test_metrics.csv')
 display(cv[['method','accuracy_mean','macro_precision_mean','macro_recall_mean','macro_f1_mean','macro_f1_std','macro_roc_auc_ovr_mean','nodes_mean']])
-display(Image(filename=str(OUT/'figures/cv_comparison.png')))
+show_plot(plot_cv_comparison(cv, decision['selected_method']))
 display(test[['method','accuracy','macro_precision','macro_recall','macro_f1','macro_roc_auc_ovr','nodes','leaves','depth','fit_seconds','inference_seconds','selected']])
-display(Image(filename=str(OUT/'figures/holdout_and_size.png')))
+show_plot(plot_holdout_and_size(test, cv.method.tolist(), decision['selected_method']))
 
 # %% [markdown]
 # ## 3 Chạy lại việc học và cắt tỉa trên tập development
@@ -136,8 +146,36 @@ explain_real_root(demo_models['Unpruned'])
 
 # %% decisions-function
 def show_pruning_decision(method):
-    log=pd.read_csv(OUT/f'decisions_{method.lower()}.csv')
-    print(method, '— nhật ký đầy đủ:',len(log),'quyết định')
+    if method not in demo_models:
+        raise ValueError("Chọn một trong các phương án: " + ", ".join(demo_models))
+    if method in ("Unpruned", "Pre-pruning", "CCP"):
+        trials = pd.read_csv(OUT/'inner_tuning_scores.csv').query(
+            "phase == 'final_development' and method == @method")
+        print(method, "· cấu hình được chọn trên inner validation")
+        display(trials.loc[trials.selected, ["candidate", "parameters", "inner_macro_f1", "nodes"]])
+        if method == "Unpruned":
+            print("Cây mốc, không có quyết định hậu cắt tỉa.")
+            return
+        display(trials[["candidate", "parameters", "inner_macro_f1", "nodes", "selected"]])
+        if method == "Pre-pruning":
+            print("Giới hạn độ sâu và kích thước lá ngay khi dựng cây.")
+            return
+        # CCP may select the starting tree. Its log is then empty, even if other cuts were tried.
+        path = cost_complexity_path(demo_models["Unpruned"])
+        step = int(trials.loc[trials.selected, "candidate"].item())
+        print(f"CCP chọn bước {step} trong {len(path)} cấu hình.")
+        if len(path) == 1:
+            print("Cây ban đầu chỉ có một lá.")
+            return
+        print("Minh họa lần cắt đầu tiên trong chuỗi thử." if step else
+              "Giữ cây gốc. Dưới đây là lần cắt thử đầu tiên, không áp dụng cho cây cuối.")
+        log = pd.DataFrame(path[1][1].pruning_log_)
+    else:
+        log = pd.DataFrame(demo_models[method].pruning_log_)
+    if log.empty:
+        print(method, "· không có nút cần xét cắt.")
+        return
+    print(method, '· số quyết định đang minh họa:', len(log))
     chosen=log.loc[log.accepted.eq(True)] if 'accepted' in log else log.loc[log.action.ne('keep')] if 'action' in log else log
     row=(chosen if not chosen.empty else log).iloc[0]
     display(row.to_frame('Giá trị thực tại nút'))
@@ -154,11 +192,8 @@ def show_pruning_decision(method):
         print(f"alpha=({row.leaf_training_errors}-{row.subtree_training_errors})/({row.root_training_rows}*({row.subtree_leaves}-1))={row.alpha:.8f}")
 
 # %% decisions-call
-for method in ['REP','PEP','EBP','MEP']:
+for method in demo_models:
     show_pruning_decision(method)
-ccp=pd.read_csv(OUT/'inner_tuning_scores.csv').query("phase=='final_development' and method=='CCP'")
-display(ccp)
-print('CCP có thể chọn bước 0 (giữ cây gốc). Điều đó không có nghĩa chưa chạy các bước cắt tỉa.')
 
 # %% [markdown]
 # ## 5 Confusion matrix và thế số các phép đánh giá
@@ -177,10 +212,11 @@ def explain_metrics(method):
         print(f"{row['class']}: Precision={tp}/({tp}+{fp})={row['precision']:.6f}; Recall={tp}/({tp}+{fn})={row['recall']:.6f}; F1=2*{tp}/(2*{tp}+{fp}+{fn})={row['f1']:.6f}")
     print(f"Accuracy={int(np.trace(matrix))}/{int(matrix.to_numpy().sum())}={np.trace(matrix)/matrix.to_numpy().sum():.4%}")
     print('Macro-F1=('+'+'.join(f'{v:.6f}' for v in counts.f1)+f')/4={counts.f1.mean():.4%}')
+    return matrix
 
 # %% metrics-call
-explain_metrics(decision['selected_method'])
-display(Image(filename=str(OUT/'figures/selected_confusion.png')))
+matrix = explain_metrics(decision['selected_method'])
+show_plot(plot_selected_confusion(matrix, decision['selected_method']))
 
 # %% [markdown]
 # ## 6 ROC AUC và bảng diện tích
@@ -193,8 +229,9 @@ curve=pd.read_csv(OUT/'roc_thresholds_and_areas.csv')
 beverage=curve.loc[curve.model.eq(decision['selected_method'])&curve['class'].eq('Beverage')]
 display(beverage)
 print('AUC Beverage = tổng strip_area =',beverage.strip_area.sum())
-display(pd.read_csv(OUT/'roc_auc_per_class.csv').loc[lambda f:f.model.eq(decision['selected_method'])])
-display(Image(filename=str(OUT/'figures/selected_roc.png')))
+auc_by_class = pd.read_csv(OUT/'roc_auc_per_class.csv')
+display(auc_by_class.loc[lambda f:f.model.eq(decision['selected_method'])])
+show_plot(plot_selected_roc(curve, auc_by_class, decision['selected_method']))
 
 # %% [markdown]
 # ## 7 Mô hình tốt lên thế nào và giới hạn kết luận
@@ -209,6 +246,6 @@ base=test.loc[test.method.eq('Unpruned')].iloc[0]
 display(test[['method','delta_accuracy_pp','delta_macro_f1_pp','node_reduction_percent','train_test_accuracy_gap_pp']])
 print(f"Nhóm chọn {decision['selected_method']} theo mean outer-validation macro-F1. Test: macro-F1 tăng {selected.delta_macro_f1_pp:.3f} điểm phần trăm; nút giảm {selected.node_reduction_percent:.2f}%; AUC thay đổi {(selected.macro_roc_auc_ovr-base.macro_roc_auc_ovr)*100:+.3f} điểm phần trăm.")
 display(pd.Series(decision['paired_uncertainty']).to_frame('Kết quả'))
-display(Image(filename=str(OUT/'figures/paired_uncertainty.png')))
+show_plot(plot_paired_uncertainty(decision['paired_uncertainty']))
 display(pd.read_csv(OUT/'changed_predictions.csv'))
 print('Kết luận có điều kiện; cần dữ liệu kiểm tra mới để xác nhận. Nhật ký, tham số, RecipeId và checksum đều lưu trong outputs/pruning_study.')

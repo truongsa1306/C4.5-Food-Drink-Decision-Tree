@@ -10,20 +10,20 @@ STAGE_NAMES = ["Cleaning", "Integration", "Transformation", "Feature engineering
 def prepare_food_data(raw_csv, project_root, max_per_class=500, random_state=42):
     if max_per_class < 1:
         raise ValueError("max_per_class must be positive")
-    root, raw_csv = Path(project_root), Path(raw_csv)
-    tables, processed = root / "outputs/tables", root / "data/processed"
-    tables.mkdir(parents=True, exist_ok=True)
-    processed.mkdir(parents=True, exist_ok=True)
-    header = pd.read_csv(raw_csv, nrows=0).columns.tolist()
+    root, raw_csv = Path(project_root), Path(raw_csv)  # đường dẫn thư mục gốc và file  nguồn
+    tables, processed = root / "outputs/tables", root / "data/processed"  # thư mục lưu bảng audit và dữ liệu đã xử lý
+    tables.mkdir(parents=True, exist_ok=True)  # tạo thư mục nếu chưa tồn tại
+    processed.mkdir(parents=True, exist_ok=True)  # tạo thư mục nếu chưa tồn tại
+    header = pd.read_csv(raw_csv, nrows=0).columns.tolist()  # đọc header để kiểm tra cột của nguồn
     if set(SOURCE_COLUMNS) - set(header):
-        raise ValueError("Food.com CSV is missing required columns")
-    raw = pd.read_csv(raw_csv, usecols=SOURCE_COLUMNS, low_memory=False)
-    missing = raw.isna().sum().rename("missing_count").to_frame()
-    missing["missing_percent"] = missing.missing_count / len(raw) * 100
-    missing.to_csv(tables / "missingness_source_columns.csv", index_label="column")
+        raise ValueError("Food.com CSV is missing required columns")  # kiểm tra cột nguồn có đầy đủ không
+    raw = pd.read_csv(raw_csv, usecols=SOURCE_COLUMNS, low_memory=False)  # đọc dữ liệu nguồn, chỉ lấy cột cần thiết
+    missing = raw.isna().sum().rename("missing_count").to_frame()  # đếm số giá trị thiếu cho từng cột
+    missing["missing_percent"] = missing.missing_count / len(raw) * 100  # tính phần trăm giá trị thiếu
+    missing.to_csv(tables / "missingness_source_columns.csv", index_label="column")  # ghi bảng missingness cho từng cột nguồn
     # Define the task before the six stages. Out-of-scope categories are NOT dirt.
-    categories = raw.RecipeCategory.astype("string").str.strip()
-    scope = raw.loc[categories.isin(CLASS_MAP)].copy()
+    categories = raw.RecipeCategory.astype("string").str.strip()  # chuẩn hóa cột RecipeCategory thành string và loại bỏ khoảng trắng thừa
+    scope = raw.loc[categories.isin(CLASS_MAP)].copy()  # lọc ra các dòng thuộc các category trong CLASS_MAP, tạo bản sao để xử lý
     pd.DataFrame([{"source_rows": len(raw), "source_columns": len(header), "scope_rows": len(scope),
         "out_of_scope_rows": len(raw)-len(scope), "reason": "Bài toán chỉ nghiên cứu bốn category đã chọn; không coi category khác là dữ liệu bẩn."}]).to_csv(tables / "preprocessing_scope.csv", index=False)
     source_counts = categories.loc[scope.index].map(CLASS_MAP).value_counts().reindex(CLASS_ORDER, fill_value=0)
@@ -45,12 +45,14 @@ def prepare_food_data(raw_csv, project_root, max_per_class=500, random_state=42)
 
     # 1. Cleaning: parse temporary probes to detect invalid raw values. Source
     # values are kept for before/after trace; numeric conversion is stage 3.
-    probes = scope[NUTRIENTS].apply(pd.to_numeric, errors="coerce")
-    probes["PrepMinutes"] = pd.to_timedelta(scope.PrepTime, errors="coerce").dt.total_seconds()/60
-    probes["CookMinutes"] = pd.to_timedelta(scope.CookTime, errors="coerce").dt.total_seconds()/60
-    flags = pd.DataFrame({"duplicate_id": scope.RecipeId.duplicated(keep="first"),
-        "missing_id": scope.RecipeId.isna(), "missing_or_unparseable": probes[FEATURES].isna().any(axis=1),
-        "infinite": np.isinf(probes[FEATURES]).any(axis=1), "negative": probes[FEATURES].lt(0).any(axis=1),
+    probes = scope[NUTRIENTS].apply(pd.to_numeric, errors="coerce")  # chuyển đổi các cột dinh dưỡng sang số, lỗi sẽ trở thành NaN
+    probes["PrepMinutes"] = pd.to_timedelta(scope.PrepTime, errors="coerce").dt.total_seconds()/60  # chuyển đổi PrepTime sang phút, lỗi sẽ trở thành NaN
+    probes["CookMinutes"] = pd.to_timedelta(scope.CookTime, errors="coerce").dt.total_seconds()/60  # chuyển đổi CookTime sang phút, lỗi sẽ trở thành NaN
+    flags = pd.DataFrame({"duplicate_id": scope.RecipeId.duplicated(keep="first"),  # cờ cho các dòng có RecipeId trùng lặp, giữ dòng đầu tiên
+        "missing_id": scope.RecipeId.isna(),
+        "missing_or_unparseable": probes[FEATURES].isna().any(axis=1),
+        "infinite": np.isinf(probes[FEATURES]).any(axis=1),
+        "negative": probes[FEATURES].lt(0).any(axis=1),
         "invalid_servings": probes.RecipeServings.le(0)}, index=scope.index)
     invalid = flags.any(axis=1)
     cleaned = scope.loc[~invalid].copy()

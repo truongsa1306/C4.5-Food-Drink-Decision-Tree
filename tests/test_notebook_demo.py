@@ -28,8 +28,10 @@ class NotebookDemoTests(unittest.TestCase):
             self.assertEqual(predicted, saved.loc[holdout.RecipeId, "pred::" + column].tolist())
         results = self.ns["run_demo_examples"](self.context)
         self.assertTrue(results["Đúng hành vi mong đợi"].all())
-        self.assertEqual(len(results), 26)
-        self.assertEqual((results["Kết quả"] == "Dự đoán sai").sum(), 2)
+        self.assertEqual(set(self.context["prediction_columns"].values()), {
+            "Unpruned", "Pre-pruning", "REP", "PEP", "EBP", "CCP", "MEP"})
+        self.assertEqual(len(results), 7 * 13)
+        self.assertEqual((results["Kết quả"] == "Dự đoán sai").sum(), 7)
 
     def test_invalid_input_never_reaches_the_tree(self):
         class ForbiddenTree:

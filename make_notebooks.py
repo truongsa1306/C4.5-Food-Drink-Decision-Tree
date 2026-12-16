@@ -22,6 +22,27 @@ def interactive_demo_cells() -> list[tuple[str, str]]:
     return cells
 
 
+def extra_tree_demo(root, filename, definitions):
+    from make_current_notebooks import tree_demo_cells, template_cells
+    def pairs(cells):
+        return [(c.cell_type,c.source) for c in cells]
+    if filename.startswith("02_"):
+        at = next(i+1 for i,(_,src) in enumerate(definitions) if "tree = C45LikeTree(" in src)
+        definitions[at:at] = pairs(tree_demo_cells(root, "baseline"))
+    if filename.startswith("03_"):
+        from make_current_notebooks import implementation_cells
+        at = next(i for i,(_,src) in enumerate(definitions) if "model_comparison_svg(cv_summary" in src)
+        definitions[at:at] = pairs(implementation_cells(root / "src" / "visualization.py", names={
+            "COLORS", "_text", "_write", "model_comparison_svg", "cv_folds_svg", "confusion_matrix_svg",
+            "roc_curve_svg", "roc_auc_comparison_svg", "tree_svg",
+        }))
+    if filename.startswith("04_"):
+        at = next(i+1 for i,(_,src) in enumerate(definitions) if "def validate_demo_input(" in src)
+        definitions[at:at] = pairs(tree_demo_cells(root, "live"))
+        definitions += pairs(template_cells(root/"notebook_templates/last_recipe.py"))
+    return definitions
+
+
 def _cell(kind: str, source: str, cell_id: str) -> dict:
     return {
         "cell_type": kind,
@@ -216,12 +237,13 @@ def build_notebooks(root: str | Path) -> list[Path]:
                 """),
                 ("code", """
                 from IPython.display import SVG, display
-                display(SVG(filename=str(ROOT / "outputs/figures/model_comparison.svg")))
-                display(SVG(filename=str(ROOT / "outputs/figures/cv_fold_scores.svg")))
+                display(SVG(data=model_comparison_svg(cv_summary, test_metrics, path=None)))
+                display(SVG(data=cv_folds_svg(cv_folds, path=None)))
                 """),
                 ("code", """
                 display(pd.read_csv(ROOT / "outputs/tables/holdout_per_class_metrics.csv"))
-                display(SVG(filename=str(ROOT / "outputs/figures/confusion_c4_5_like_gain_ratio.svg")))
+                matrix = pd.read_csv(ROOT / "outputs/tables/confusion_c4_5_like_gain_ratio.csv", index_col=0)
+                display(SVG(data=confusion_matrix_svg(matrix, path=None, title="C4.5-like (gain ratio)")))
                 """),
                 ("markdown", """
                 ### Hạn chế khi so sánh
@@ -484,8 +506,9 @@ def build_notebooks(root: str | Path) -> list[Path]:
                 display(cv_auc[["model", "macro_roc_auc_ovr_mean", "macro_roc_auc_ovr_std", "weighted_roc_auc_ovr_mean"]].round(4))
                 display(test_auc[["model", "macro_roc_auc_ovr", "weighted_roc_auc_ovr"]].round(4))
                 display(per_class_auc.loc[per_class_auc["model"].eq("C4.5-like (gain ratio)")].round(4))
-                display(SVG(filename=str(ROOT / "outputs/figures/roc_c4_5_like_gain_ratio.svg")))
-                display(SVG(filename=str(ROOT / "outputs/figures/roc_auc_comparison.svg")))
+                curves = pd.read_csv(ROOT / "outputs/tables/holdout_roc_curves.csv")
+                display(SVG(data=roc_curve_svg(curves, per_class_auc, path=None)))
+                display(SVG(data=roc_auc_comparison_svg(cv_auc, test_auc, path=None)))
                 """),
                 ("markdown", """
                 ### Cắt tỉa cây: so sánh trước và sau
@@ -506,7 +529,7 @@ def build_notebooks(root: str | Path) -> list[Path]:
                 display(pruned_metrics.loc[pruned_metrics["model"].isin([
                     "C4.5-like (gain ratio)", "C4.5-like + reduced-error pruning"
                 ]), ["model", "fit_rows", "pruning_rows", "accuracy", "macro_f1", "macro_roc_auc_ovr"]].round(4))
-                display(SVG(filename=str(ROOT / "outputs/figures/c45_like_pruned_tree.svg")))
+                display(SVG(data=tree_svg(pruned, path=None, title="C4.5-like sau REP")))
                 """),
             ])
 
@@ -517,6 +540,7 @@ def build_notebooks(root: str | Path) -> list[Path]:
             definitions = [("markdown", "**Cập nhật:** [Notebook 00](00_Full_Project_Demo.ipynb) có toàn bộ code hiện tại; [notebook 06](06_Pruning_Methods_Study.ipynb) so sánh REP, PEP, EBP, CCP, MEP với cây chưa hậu cắt tỉa và tiền cắt tỉa. Các bảng/cây C4.5-like dưới đây thuộc thí nghiệm trước. Giao diện ở cuối 00/04 tự nạp mô hình được chọn trong nghiên cứu mới; mở bằng HTML/trình duyệt."), *definitions]
         if filename in {"00_Full_Project_Demo.ipynb", "04_C45_Live_Demo.ipynb"}:
             definitions = [*definitions, *interactive_demo_cells()]
+        definitions = extra_tree_demo(root, filename, definitions)
         base = Path(filename).stem.replace("_", "-").lower()
         cells = [_cell(kind, source, f"nb-{base}-{i}") for i, (kind, source) in enumerate(definitions)]
         notebook = {

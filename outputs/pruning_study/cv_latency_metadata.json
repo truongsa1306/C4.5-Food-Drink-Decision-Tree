@@ -1,0 +1,11 @@
+{
+  "measured_utc": "2026-12-16T12:06:51.771092+00:00",
+  "system": "Windows",
+  "machine": "AMD64",
+  "python": "3.13.9",
+  "clock": "perf_counter_ns",
+  "warmups": 3,
+  "rounds": 31,
+  "order_seed": 42,
+  "study_locked_utc": "2026-12-16T06:03:27.379188+00:00"
+}

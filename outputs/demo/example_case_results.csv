@@ -25,3 +25,68 @@ C4.5 R8 + MEP — chọn bằng validation,Fail nhập liệu — NaN,,"Kịch b
 C4.5 R8 + MEP — chọn bằng validation,Fail nhập liệu — vô cực,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: NaN và vô cực không hợp lệ.,True
 C4.5 R8 + MEP — chọn bằng validation,Hợp lệ — số thập phân dùng dấu phẩy,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
 C4.5 R8 + MEP — chọn bằng validation,Hợp lệ — món không cần nấu (0 phút),,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + Pre-pruning,Đúng nhãn thật — Beverage,153963.0,Food.com holdout,Beverage,Beverage,Đúng nhãn đối chiếu,,True
+C4.5 R8 + Pre-pruning,Đúng nhãn thật — Dessert,200228.0,Food.com holdout,Dessert,Dessert,Đúng nhãn đối chiếu,,True
+C4.5 R8 + Pre-pruning,Đúng nhãn thật — Lunch/Snacks,250206.0,Food.com holdout,Lunch/Snacks,Lunch/Snacks,Đúng nhãn đối chiếu,,True
+C4.5 R8 + Pre-pruning,Đúng nhãn thật — Main Dish,216425.0,Food.com holdout,Main Dish,Main Dish,Đúng nhãn đối chiếu,,True
+C4.5 R8 + Pre-pruning,Fail mô hình — một món bị phân loại sai,526057.0,Food.com holdout,Lunch/Snacks,Beverage,Dự đoán sai,,True
+C4.5 R8 + Pre-pruning,Fail nhập liệu — bỏ trống Calories,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: cần nhập số (kcal).,True
+C4.5 R8 + Pre-pruning,Fail nhập liệu — Protein âm,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Protein: phải từ 0 trở lên.,True
+C4.5 R8 + Pre-pruning,Fail nhập liệu — khẩu phần bằng 0,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Khẩu phần: phải lớn hơn 0.,True
+C4.5 R8 + Pre-pruning,Fail nhập liệu — thời gian là chữ,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,"Nấu: chỉ nhập số, không kèm chữ hoặc đơn vị.",True
+C4.5 R8 + Pre-pruning,Fail nhập liệu — NaN,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Natri: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + Pre-pruning,Fail nhập liệu — vô cực,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + Pre-pruning,Hợp lệ — số thập phân dùng dấu phẩy,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + Pre-pruning,Hợp lệ — món không cần nấu (0 phút),,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + REP,Đúng nhãn thật — Beverage,153963.0,Food.com holdout,Beverage,Beverage,Đúng nhãn đối chiếu,,True
+C4.5 R8 + REP,Đúng nhãn thật — Dessert,200228.0,Food.com holdout,Dessert,Dessert,Đúng nhãn đối chiếu,,True
+C4.5 R8 + REP,Đúng nhãn thật — Lunch/Snacks,250206.0,Food.com holdout,Lunch/Snacks,Lunch/Snacks,Đúng nhãn đối chiếu,,True
+C4.5 R8 + REP,Đúng nhãn thật — Main Dish,216425.0,Food.com holdout,Main Dish,Main Dish,Đúng nhãn đối chiếu,,True
+C4.5 R8 + REP,Fail mô hình — một món bị phân loại sai,526057.0,Food.com holdout,Lunch/Snacks,Beverage,Dự đoán sai,,True
+C4.5 R8 + REP,Fail nhập liệu — bỏ trống Calories,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: cần nhập số (kcal).,True
+C4.5 R8 + REP,Fail nhập liệu — Protein âm,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Protein: phải từ 0 trở lên.,True
+C4.5 R8 + REP,Fail nhập liệu — khẩu phần bằng 0,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Khẩu phần: phải lớn hơn 0.,True
+C4.5 R8 + REP,Fail nhập liệu — thời gian là chữ,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,"Nấu: chỉ nhập số, không kèm chữ hoặc đơn vị.",True
+C4.5 R8 + REP,Fail nhập liệu — NaN,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Natri: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + REP,Fail nhập liệu — vô cực,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + REP,Hợp lệ — số thập phân dùng dấu phẩy,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + REP,Hợp lệ — món không cần nấu (0 phút),,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + PEP,Đúng nhãn thật — Beverage,153963.0,Food.com holdout,Beverage,Beverage,Đúng nhãn đối chiếu,,True
+C4.5 R8 + PEP,Đúng nhãn thật — Dessert,200228.0,Food.com holdout,Dessert,Dessert,Đúng nhãn đối chiếu,,True
+C4.5 R8 + PEP,Đúng nhãn thật — Lunch/Snacks,250206.0,Food.com holdout,Lunch/Snacks,Lunch/Snacks,Đúng nhãn đối chiếu,,True
+C4.5 R8 + PEP,Đúng nhãn thật — Main Dish,216425.0,Food.com holdout,Main Dish,Main Dish,Đúng nhãn đối chiếu,,True
+C4.5 R8 + PEP,Fail mô hình — một món bị phân loại sai,526057.0,Food.com holdout,Lunch/Snacks,Beverage,Dự đoán sai,,True
+C4.5 R8 + PEP,Fail nhập liệu — bỏ trống Calories,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: cần nhập số (kcal).,True
+C4.5 R8 + PEP,Fail nhập liệu — Protein âm,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Protein: phải từ 0 trở lên.,True
+C4.5 R8 + PEP,Fail nhập liệu — khẩu phần bằng 0,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Khẩu phần: phải lớn hơn 0.,True
+C4.5 R8 + PEP,Fail nhập liệu — thời gian là chữ,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,"Nấu: chỉ nhập số, không kèm chữ hoặc đơn vị.",True
+C4.5 R8 + PEP,Fail nhập liệu — NaN,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Natri: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + PEP,Fail nhập liệu — vô cực,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + PEP,Hợp lệ — số thập phân dùng dấu phẩy,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + PEP,Hợp lệ — món không cần nấu (0 phút),,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + EBP,Đúng nhãn thật — Beverage,153963.0,Food.com holdout,Beverage,Beverage,Đúng nhãn đối chiếu,,True
+C4.5 R8 + EBP,Đúng nhãn thật — Dessert,200228.0,Food.com holdout,Dessert,Dessert,Đúng nhãn đối chiếu,,True
+C4.5 R8 + EBP,Đúng nhãn thật — Lunch/Snacks,250206.0,Food.com holdout,Lunch/Snacks,Lunch/Snacks,Đúng nhãn đối chiếu,,True
+C4.5 R8 + EBP,Đúng nhãn thật — Main Dish,216425.0,Food.com holdout,Main Dish,Main Dish,Đúng nhãn đối chiếu,,True
+C4.5 R8 + EBP,Fail mô hình — một món bị phân loại sai,526057.0,Food.com holdout,Lunch/Snacks,Beverage,Dự đoán sai,,True
+C4.5 R8 + EBP,Fail nhập liệu — bỏ trống Calories,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: cần nhập số (kcal).,True
+C4.5 R8 + EBP,Fail nhập liệu — Protein âm,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Protein: phải từ 0 trở lên.,True
+C4.5 R8 + EBP,Fail nhập liệu — khẩu phần bằng 0,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Khẩu phần: phải lớn hơn 0.,True
+C4.5 R8 + EBP,Fail nhập liệu — thời gian là chữ,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,"Nấu: chỉ nhập số, không kèm chữ hoặc đơn vị.",True
+C4.5 R8 + EBP,Fail nhập liệu — NaN,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Natri: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + EBP,Fail nhập liệu — vô cực,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + EBP,Hợp lệ — số thập phân dùng dấu phẩy,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + EBP,Hợp lệ — món không cần nấu (0 phút),,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + CCP,Đúng nhãn thật — Beverage,153963.0,Food.com holdout,Beverage,Beverage,Đúng nhãn đối chiếu,,True
+C4.5 R8 + CCP,Đúng nhãn thật — Dessert,200228.0,Food.com holdout,Dessert,Dessert,Đúng nhãn đối chiếu,,True
+C4.5 R8 + CCP,Đúng nhãn thật — Lunch/Snacks,250206.0,Food.com holdout,Lunch/Snacks,Lunch/Snacks,Đúng nhãn đối chiếu,,True
+C4.5 R8 + CCP,Đúng nhãn thật — Main Dish,216425.0,Food.com holdout,Main Dish,Main Dish,Đúng nhãn đối chiếu,,True
+C4.5 R8 + CCP,Fail mô hình — một món bị phân loại sai,526057.0,Food.com holdout,Lunch/Snacks,Beverage,Dự đoán sai,,True
+C4.5 R8 + CCP,Fail nhập liệu — bỏ trống Calories,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: cần nhập số (kcal).,True
+C4.5 R8 + CCP,Fail nhập liệu — Protein âm,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Protein: phải từ 0 trở lên.,True
+C4.5 R8 + CCP,Fail nhập liệu — khẩu phần bằng 0,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Khẩu phần: phải lớn hơn 0.,True
+C4.5 R8 + CCP,Fail nhập liệu — thời gian là chữ,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,"Nấu: chỉ nhập số, không kèm chữ hoặc đơn vị.",True
+C4.5 R8 + CCP,Fail nhập liệu — NaN,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Natri: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + CCP,Fail nhập liệu — vô cực,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,,Lỗi nhập liệu,Năng lượng: NaN và vô cực không hợp lệ.,True
+C4.5 R8 + CCP,Hợp lệ — số thập phân dùng dấu phẩy,,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True
+C4.5 R8 + CCP,Hợp lệ — món không cần nấu (0 phút),,"Kịch bản kiểm tra, biến đổi từ RecipeId 153963",,Beverage,Đã dự đoán — chưa có nhãn thật,,True

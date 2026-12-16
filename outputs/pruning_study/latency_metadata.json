@@ -1,0 +1,12 @@
+{
+  "measured_utc": "2026-12-16T11:35:27.268018+00:00",
+  "system": "Windows",
+  "machine": "AMD64",
+  "logical_cpus": 12,
+  "python": "3.13.9",
+  "batch_rounds": 31,
+  "batch_size": 400,
+  "single_calls_per_model": 400,
+  "warmup_rounds_per_mode": 3,
+  "order_seed": 42
+}

@@ -36,13 +36,36 @@ def implementation_cells(path, names=None, constants_only=False):
             continue
         if constants_only and not isinstance(node,(ast.Assign,ast.AnnAssign)):
             continue
-        if names is not None and getattr(node,'name',None) not in names:
+        name = getattr(node, 'name', None)
+        if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name):
+            name = node.targets[0].id
+        if names is not None and name not in names:
             continue
         start=min([node.lineno]+[d.lineno for d in getattr(node,'decorator_list',[])])
         cells.append(nbformat.v4.new_code_cell('\n'.join(lines[start-1:node.end_lineno])))
     if imports:
         cells.insert(0,nbformat.v4.new_code_cell('\n'.join(imports)))
     return cells
+
+
+
+def tree_demo_cells(root, kind):
+    # Materialize the chart, model traversal and input checks in the notebook.
+    folder = root / 'notebook_templates'
+    plots = template_cells(folder / 'tree_view.py')
+    route = template_cells(folder / 'recipe_route.py')
+    if kind == 'baseline':
+        return plots + [nbformat.v4.new_code_cell('cay = tree\nve_cay(cay, "C4.5-like · Cây của thí nghiệm ban đầu")')]
+    if kind == 'live':
+        live = nbformat.v4.new_code_cell('key = "pruned" if "pruned" in demo_context["models"] else "unpruned"\ncay = demo_context["models"][key]\nve_cay(cay, DEMO_MODELS[key][0])')
+        return plots + [live] + route
+    # Reuse the very same validation logic as the browser demo.
+    code = (folder / 'interactive_demo.py').read_text(encoding='utf8')
+    validators = [ast.get_source_segment(code, stmt) for stmt in ast.parse(code).body
+                  if (isinstance(stmt,ast.FunctionDef) and stmt.name=='validate_demo_input')
+                  or (isinstance(stmt,ast.Assign) and getattr(stmt.targets[0], 'id','') == 'DEMO_FIELDS')]
+    validate = nbformat.v4.new_code_cell('import math\n' + '\n\n'.join(validators))
+    return plots + template_cells(folder / 'trees_study.py') + route[:1] + [validate] + route[1:]
 
 
 def save(root,name,cells):
@@ -118,6 +141,17 @@ print('Đã định nghĩa code trong notebook; model được lưu theo tên mo
     for cell in study:
         if cell.cell_type=='code' and 'decision=research(retrain=False)' in cell.source:
             cell.source=cell.source.replace('decision=research(retrain=False)','decision=research(retrain=True)')
+    show_at = next(i+1 for i,c in enumerate(study) if c.source.startswith('demo_models=demo_pruning_on_real_rows()'))
+    study[show_at:show_at] = tree_demo_cells(root,'study')
+    timing_at = next(i + 1 for i, c in enumerate(study) if c.source.startswith("cv=pd.read_csv(OUT/'cv_summary.csv')"))
+    timing = template_cells(root / 'notebook_templates/inference_benchmark.py')
+    joint = template_cells(root / 'notebook_templates/joint_evaluation.py')
+    study[timing_at:timing_at] = timing + joint[:-2]
+    study.extend([
+        nbformat.v4.new_markdown_cell('### Kết luận về thời gian dự đoán'),
+        nbformat.v4.new_code_cell('explain_prediction_latency(timing_summary, timing_selected)'),
+        *joint[-2:],
+    ])
     study_path=save(root,'06_Pruning_Methods_Study.ipynb',study)
     # One complete, runnable notebook for reviewing everything in sequence.
     intro=nbformat.v4.new_markdown_cell('# 00 — Toàn bộ đồ án bằng notebook Jupyter\nNhóm 1. Chạy lần lượt từng ô: sáu bước tiền xử lý có dữ liệu trước/sau, code xây cây, code cắt tỉa, thử cấu hình trên validation, confusion matrix, ROC-AUC và kết luận trên số liệu thật.')
@@ -126,6 +160,8 @@ print('Đã định nghĩa code trong notebook; model được lưu theo tên mo
     full=[intro]+preprocessing+study[:after_training]+paired+study[after_training:]
     from make_notebooks import interactive_demo_cells
     full += [nbformat.v4.new_markdown_cell(s) if k=='markdown' else nbformat.v4.new_code_cell(s) for k,s in interactive_demo_cells()]
+    full += template_cells(root/'notebook_templates/last_recipe.py')
+    full += template_cells(root/'notebook_templates/quick_comparison.py')
     full_path=save(root,'00_Full_Project_Demo.ipynb',full)
     return [pre_path,study_path,full_path]
 
